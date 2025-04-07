@@ -17,7 +17,7 @@ sudo ufw allow PORT_NUMBER
 
 ## Seeding
 
-Read `teister-seeder` [Wiki](https://github.com/twisterarmy/twister-seeder/wiki) for more details
+Read `twister-seeder` [Wiki](https://github.com/twisterarmy/twister-seeder/wiki) for more details
 
 ## Mining
 
