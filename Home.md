@@ -23,7 +23,7 @@ According to the [announcement](http://twister.net.co/archives/617), on June 25,
 
 ## User interface
 
-Since Twister has no GUI, it requires a web UI application called [twister-html](https://github.com/twisterarmy/twister-html) to interact using a web browser.
+Since `twister-core` has no GUI out of the box, it requires a web UI application called [twister-html](https://github.com/twisterarmy/twister-html) to interact using a web browser.
 
 ## Install options
 
