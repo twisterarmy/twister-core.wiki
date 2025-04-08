@@ -1,6 +1,6 @@
 # About twister-core
 
-[twister-core](https://github.com/miguelfreitas/twister-core#what-is-twister) is the primary twister p2p application, released by [Miguel Freitas](https://github.com/miguelfreitas) in 2013.
+`twister-core` is the primary twister p2p application, released by [Miguel Freitas](https://github.com/miguelfreitas) in 2013.
 
 According to the original [README](https://github.com/miguelfreitas/twister-core#what-is-twister):
 
