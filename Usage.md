@@ -1,5 +1,7 @@
 ## CLI arguments
 
+Run `twisterd` with following options:
+
 ``` bash
 -?                                     This help message
 -conf=file                             Specify configuration file (default: ~/.twister/twister.conf)
