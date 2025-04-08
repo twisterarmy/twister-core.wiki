@@ -1,4 +1,4 @@
-# Network support
+# Support the network
 
 ## Become a public peer
 
