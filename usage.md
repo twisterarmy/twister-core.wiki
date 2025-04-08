@@ -1,4 +1,6 @@
-# CLI arguments
+# Usage
+
+## CLI arguments
 
 ``` bash
 -?                                     This help message
