@@ -1,4 +1,4 @@
-# How to support twister p2p network
+# Support twister p2p network
 
 ## Public peer
 
