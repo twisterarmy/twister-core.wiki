@@ -1,5 +1,3 @@
-# Support the network
-
 ## Become a public peer
 
 Assist newcomers in discovering other peers by open following ports:
