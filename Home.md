@@ -8,6 +8,8 @@ According to the original [README](https://github.com/miguelfreitas/twister-core
 > Post distribution uses kademlia DHT network and bittorrent-like swarms, both are provided by libtorrent.\
 > Both Bitcoin and libtorrent versions included here are highly patched and do not interoperate with existing networks (on purpose).
 
+Since twister is peer-to-peer software, it requires either a local (or a remote) peer application called [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html) web UI client to interact with it using a web browser.
+
 ## Requirements
 
 * CPU architectures: amd64, ARM
