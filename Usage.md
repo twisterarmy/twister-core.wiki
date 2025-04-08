@@ -1,5 +1,3 @@
-# Usage examples
-
 ## CLI arguments
 
 ``` bash
