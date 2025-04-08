@@ -1,6 +1,6 @@
 # About twister-core
 
-`twister-core` is the primary twister network application, released by [Miguel Freitas](https://github.com/miguelfreitas) in 2013.
+`twister-core` is the primary twister networking application, released by [Miguel Freitas](https://github.com/miguelfreitas) in 2013.
 
 According to the original [README](https://github.com/miguelfreitas/twister-core#what-is-twister):
 
