@@ -1,8 +1,6 @@
-# Network
+# Support twister p2p network
 
-## Support twister p2p network
-
-### Public peer
+## Public peer
 
 Assist newcomers in discovering other peers by open following ports:
 
@@ -23,7 +21,7 @@ sudo ufw allow PORT_NUMBER
 
 Read `twister-seeder` [Wiki](https://github.com/twisterarmy/twister-seeder/wiki) for more details
 
-### Mining
+## Mining
 
 Mine blocks and promote your services! This operation aims to store network meta-information on the blockchain.
 
