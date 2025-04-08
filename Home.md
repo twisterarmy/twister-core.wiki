@@ -10,6 +10,10 @@ According to the original [README](https://github.com/miguelfreitas/twister-core
 
 Since twister is peer-to-peer software, it requires either a local (or a remote) peer application called [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html) web UI client to interact with it using a web browser.
 
+## Current status
+
+According to the [announcement](http://twister.net.co/archives/617), on June 25, 2020, official project maintenance was discontinued, but the network remains active as it does not require centralized servers. Since 2021, development has been maintained by the [community](https://twisterarmy.github.io/).
+
 ## Requirements
 
 * CPU architectures: amd64, ARM
