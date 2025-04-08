@@ -1,4 +1,6 @@
-# Network support
+# Network info
+
+## Support the network
 
 ### Public peer
 
