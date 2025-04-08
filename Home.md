@@ -8,8 +8,6 @@ According to the original [README](https://github.com/miguelfreitas/twister-core
 > Post distribution uses kademlia DHT network and bittorrent-like swarms, both are provided by libtorrent.\
 > Both Bitcoin and libtorrent versions included here are highly patched and do not interoperate with existing networks (on purpose).
 
-Since Twister has no GUI, it requires a web UI application called [twister-html](https://github.com/twisterarmy/twister-html) to interact using a web browser.
-
 ## Current status
 
 According to the [announcement](http://twister.net.co/archives/617), on June 25, 2020, official project maintenance was discontinued, but the network remains active as it does not require centralized servers. Since 2021, development has been maintained by the [community](https://twisterarmy.github.io/).
@@ -22,6 +20,10 @@ According to the [announcement](http://twister.net.co/archives/617), on June 25,
   * build with dependencies: [529 Mb](https://github.com/twisterarmy/twister-core/issues/15#issuecomment-2781573423)
   * profile data: ~512 Mb in 2025 (depending on subscriptions)
 * Bandwidth: depends on the network activity, at this moment - about 2 Gb per month
+
+## User interface
+
+Since Twister has no GUI, it requires a web UI application called [twister-html](https://github.com/twisterarmy/twister-html) to interact using a web browser.
 
 ## Install options
 
