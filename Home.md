@@ -19,4 +19,4 @@ According to the original [README](https://github.com/miguelfreitas/twister-core
 
 ## Install options
 
-Since twister is peer-to-peer software, it requires either a local (or a remote) peer application called [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html) web UI client to interact with it using a web browser; the simplest way to get started is to use the latest [Flatpak bundle](https://github.com/twisterarmy/twister). To build from source, you will want to follow the instructions, depending on your system.
+The simplest way to get started is to use the latest [Flatpak bundle](https://github.com/twisterarmy/twister). To build from source, you will want to follow the instructions, depending on your system.
