@@ -1,6 +1,6 @@
-# Network info
+# Network
 
-## Support the network
+## Support twister p2p network
 
 ### Public peer
 
