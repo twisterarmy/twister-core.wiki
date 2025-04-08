@@ -1,4 +1,4 @@
-# Support twister p2p network
+# Network support
 
 ## Public peer
 
