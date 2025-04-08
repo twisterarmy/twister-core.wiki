@@ -1,4 +1,4 @@
-# Support twister p2p network
+# Network support
 
 ## Public peer
 
@@ -17,11 +17,11 @@ sudo ufw allow PORT_NUMBER
 > * use `-public_server_mode` argument on `twisterd` startup to limit JSON-RPC execution to public/safe commands only ([note](https://github.com/twisterarmy/twister-html/issues/43))
 > * `TCP` / `UDP` ports are random by default; use also `-port=PORT_NUMBER` on `twisterd` startup to make it static
 
-### Seeding
+## DNS seed
 
 Read `twister-seeder` [Wiki](https://github.com/twisterarmy/twister-seeder/wiki) for more details
 
-## Mining
+## Blocks mining
 
 Mine blocks and promote your services! This operation aims to store network meta-information on the blockchain.
 
