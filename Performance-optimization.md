@@ -1,4 +1,4 @@
-If you are running a [public peer](Support-the-network#become-a-public-peer) or just using twister-core on a machine with limited resources, consider following these recommendations:
+If you are running a [public peer](Support-the-network#become-a-public-peer) or just using `twister-core` on a machine with limited resources, consider following these recommendations:
 
 ## CPU
 
