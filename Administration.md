@@ -18,7 +18,7 @@ If you are using a single-board device to run `twisterd` with default startup op
 8. `lsblk -o PATH,SIZE,RO,TYPE,MOUNTPOINT,UUID,MODEL` - get partition `UUID`
 9. `nano /etc/fstab` - persist on startup
 
-> [!IMPORTANT]
+> [!WARNING]
 > Before making the following changes, keep in mind that the system may not boot properly if the external drive is detached!
 
 ```
@@ -42,7 +42,7 @@ Before continuing with the options below, try to search for large files inside t
 
 #### Clean up the profile cache
 
-> [!IMPORTANT]
+> [!NOTE]
 > This action is not recommended, as it drops peer exchange metadata and is useful only when you want to free up disk space without deleting the entire `~/.twister` directory with the blockchain and wallet data!
 
 In this case, you can try to remove the contents of the `~/.twister/swarm` folder (after running `systemctl stop twister-core`), as it may grow over time and take up a lot of disk space on older service nodes.
@@ -54,7 +54,7 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 > [!NOTE]
 > The permanent use of a swap file is not recommended, especially for single-board devices with integrated SSD storage; use this solution only if you want to extend the existing memory limits temporarily (e.g., to build something) without disabling the active `twisterd` process.
 
-> [!IMPORTANT]
+> [!WARNING]
 > Some commands below require `root` access: be careful not to overwrite existing `swap` files!
 
 1. `fallocate -l 1G /swapfile` - creates new `swapfile` in the filesystem root
@@ -78,7 +78,7 @@ If the `swapfile` is no longer in use, you can safely remove it:
 
 ### Limit memory usage for the twisterd process
 
-> [!IMPORTANT]
+> [!INFO]
 > Low memory values may cause `twisterd` to become unresponsive to RPC requests or render your public peer unhelpful for the network!
 
 To forcefully restrict memory resources for `twisterd` process, add the following options to the `systemd` service:
