@@ -26,6 +26,11 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 
 ## Memory
 
+### Limit memory usage for the twisterd process
+
+> [!IMPORTANT]
+> Low memory values may cause `twister-core` to become unresponsive to RPC requests or render your public peer unhelpful for the network!
+
 To forcefully restrict memory resources for `twister-core` process, add the following options to the `systemd` service:
 
 ``` twister.service
