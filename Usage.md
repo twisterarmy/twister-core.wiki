@@ -7,6 +7,11 @@ Typically, user data is created upon the first launch and stored in the home dir
 ```
 * to make this location visible in the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, ensure that hidden files are visible by using the `Ctrl+H` keyboard shortcut
 
+### Folder contents
+
+* `twister.conf` - stores `twisterd` launch options used instead of some [CLI arguments](#cli-arguments)
+* `twisterwallet.dat` - contains your existing private keys, it is same as `wallet.dat` in Bitcon, keep in safe place backup it!
+
 ## CLI arguments
 
 If you want to run `twisterd` using a proxy or bind the connection to a specified network interface, consider using the following options:
