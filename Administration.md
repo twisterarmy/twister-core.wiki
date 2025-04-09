@@ -1,6 +1,6 @@
 ## Disk
 
-### Custom profile data location
+### Custom profile location
 
 By default, `twisterd` will create a profile directory on the same drive where it is launched.
 
