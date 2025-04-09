@@ -24,7 +24,7 @@ Before continuing with the options below, try to search for large files inside t
 #### Clean up the profile cache
 
 > [!IMPORTANT]
-> This action is not recommended, as it drops peer exchange metadata and is useful only when you want to free up disk space without deleting the entire ~/profile directory!
+> This action is not recommended, as it drops peer exchange metadata and is useful only when you want to free up disk space without deleting the entire `~/.twister` directory with the blockchain and wallet data!
 
 In this case, you can try to remove the contents of the `~/.twister/swarm` folder (after running `systemctl stop twister-core`), as it may grow over time and take up a lot of disk space on older service nodes.
 
