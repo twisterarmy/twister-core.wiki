@@ -36,13 +36,13 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 > the permanent use of a swap file is not recommended, especially for single-board devices with integrated SSD storage; use this solution only if you want to extend the existing memory limits temporarily (e.g., to build something) without disabling the active `twisterd` process.
 
 > [!IMPORTANT]
-> The commands below require `root` access, be careful with the existing file names overwrite!
+> Some commands below require `root` access; `sudo` was skipped from the examples. Be careful not to overwrite existing file names!
 
 1. `fallocate -l 1G /swapfile` - creates new `swapfile` in the filesystem root
 2. `chmod 600 /swapfile` - give the valid permissions
 3. `mkswap /swapfile` - format
 4. `swapon /swapfile` - enable
-5. `htop` - make sure the memory has been extended by creating a new swap file
+5. `free -h` or `swapon --show` or `htop` - make sure the memory has been extended
 
 To make `swapfile` autoenabled on the system startab, add following line into `/etc/fstab `:
 
@@ -54,7 +54,7 @@ To make `swapfile` autoenabled on the system startab, add following line into `/
 If the `swapfile` is no longer in use, you can safely remove it:
 
 1. `swapoff /swapfile` - await to continue
-2. `htop` - make sure the `swapfile` was disabled
+2. `free -h` or `swapon --show` or `htop` - make sure the `swapfile` was disabled
 3. `rm /swapfile` - free disk by removing `swapfile` created in the previous steps
 
 ### Limit memory usage for the twisterd process
