@@ -8,7 +8,21 @@ If you're a [network supporter](Support-the-network) and [mining blocks](Support
 
 ## Disk
 
-Feel free to clean up the `~/.twister/swarm` folder (after `systemctl stop twister-core`), as it may grow over time.
+### Free additional disk space
+
+Before continuing with the options below, try to search for large files inside the user profile under which you are running the `twister-core` service:
+
+``` bash
+find ~ -type f -size +50M
+```
+* watch for `.log` files in results to clean up and prioritize their management
+
+#### Clean up the profile cache
+
+> [!IMPORTANT]
+> This action is not recommended, as it drops peer exchange metadata and is useful only when you want to free up disk space without deleting the entire ~/profile directory!
+
+In this case, you can try to remove the contents of the `~/.twister/swarm` folder (after running systemctl stop twister-core), as it may grow over time and take up a lot of disk space on older service nodes.
 
 ## Memory
 
