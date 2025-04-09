@@ -19,7 +19,7 @@ If you are using a single-board device to run `twisterd` with default startup op
 9. `nano /etc/fstab` - persist on startup
 
 > [!WARNING]
-> Before making the following changes, keep in mind that the system may not boot properly if the external drive is detached!
+> Before making the following changes, keep in mind that modifying `/etc/fstab` may cause the system to not boot properly if the external drive is detached!
 
 ```
 # <file system>                      <mount point> <type> <options>                    <dump> <pass>
@@ -63,12 +63,16 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 4. `swapon /swapfile` - enable
 5. `free -h` or `swapon --show` or `htop` - make sure the memory has been extended
 
-To make `swapfile` autoenabled on the system startab, add following line into `/etc/fstab `:
-
-``` /etc/fstab 
-# <file system>   <mount point>   <type>   <options>   <dump> <pass>
-/swapfile         none            swap     sw          0      0
-```
+> [!TIP]
+> To make `swapfile` autoenabled on the system startab, add following line into `/etc/fstab `:
+> 
+> > [!WARNING]
+> > Before making the following changes, keep in mind that modifying `/etc/fstab` may cause the system to not boot properly if the external drive is detached!
+> 
+> ``` /etc/fstab 
+> # <file system>   <mount point>   <type>   <options>   <dump> <pass>
+> /swapfile         none            swap     sw          0      0
+> ```
 
 If the `swapfile` is no longer in use, you can safely remove it:
 
