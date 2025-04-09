@@ -12,11 +12,36 @@ If you're a [network supporter](Support-the-network) and [mining blocks](Support
 
 ## Disk
 
-### External drive for the profile data
+### Custom profile data location
 
 By default, `twisterd` will create a profile directory on the same drive where it is launched.
 
-If you are using a single-board device to run `twisterd` with default startup options, this could lead to many overwrite operations on the built-in SSD storage and reduce its lifespan. To resolve this, launch `./twisterd` with the `-datadir=DATA` [argument](Usage#cli-arguments), where `DATA` is an absolute path to your custom [profile data location](#profile-data). For example, you can specify a location on an external USB drive mounted that is easy to replace.
+If you are using a single-board device to run `twisterd` with default startup options, this could lead to many overwrite operations on the built-in SSD storage and reduce its lifespan. To resolve this, launch `./twisterd` with the `-datadir=DATA` [argument](Usage#cli-arguments), where `DATA` is an absolute path to your custom [profile data location](#profile-data). For example, you can specify a location on an external drive (like a USB flash drive) mounted that is easy to replace or extend in size.
+
+#### External drive
+
+1. connect your drive then run `parted -l` to check the location, the output should be like `/dev/sda`
+2. navigate to the partition manager for this device using the command `parted /dev/sda`
+3. `mklabel gpt` - set partition format
+4. `mkpart logical ext4 0% 100%` - to use all available space
+5. `print free` check if everything fine here
+6. `quit` - save and exit 
+7. `mkfs -t ext4 /dev/sda1` - format partition created
+8. `lsblk -o PATH,SIZE,RO,TYPE,MOUNTPOINT,UUID,MODEL` - get partition `UUID`
+9. `nano /etc/fstab` - persist on startup
+
+> [!IMPORTANT]
+> Pay attention: after steps below, the system may not boot properly if the external drive is detached!
+
+```
+# <file system>                      <mount point> <type> <options>                    <dump> <pass>
+...
+UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxx /mnt/sda1     ext4  defaults,noatime,rw,user,auto 0      2
+```
+* save and exit
+
+10. `mv ~/.twister /mnt/sda1/.twister`
+11. `./twisterd -datadir=/mnt/sda1/.twister`
 
 ### Free additional space
 
