@@ -32,9 +32,11 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 
 ### Extend memory by using swapfile
 
+> [!NOTE]
+> the permanent use of a swap file is not recommended, especially for single-board devices with integrated SSD storage; use this solution only if you want to extend the existing memory limits temporarily (e.g., to build something) without disabling the active `twisterd` process.
+
 > [!IMPORTANT]
-> * the permanent use of a swap file is not recommended, especially for single-board devices with integrated SSD storage;
-> * the commands below require `root` access, be careful with the existing file names overwrite!
+> The commands below require `root` access, be careful with the existing file names overwrite!
 
 1. `fallocate -l 1G /swapfile` - creates new `swapfile` in the filesystem root
 2. `chmod 600 /swapfile` - give the valid permissions
