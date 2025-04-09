@@ -1,3 +1,12 @@
+## Profile location
+
+Typically, user data is stored in the home directory of the user who runs the `twisterd` process:
+
+``` bash
+/home/username/.twister
+```
+* to make this location visible in the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, ensure that hidden files are visible by using the `Ctrl+H` keyboard shortcut
+
 ## CLI arguments
 
 Run `twisterd` with following options:
