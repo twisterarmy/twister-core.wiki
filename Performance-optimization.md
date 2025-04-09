@@ -14,7 +14,7 @@ Feel free to clean up the `~/.twister/swarm` folder, as it may grow over time.
 
 To forcefully restrict memory resources for `twister-core` process, add the following options to the `systemd` service:
 
-```
+``` twister.service
 [Service]
 MemoryHigh=256M
 MemoryMax=512M
