@@ -64,7 +64,7 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 5. `free -h` or `swapon --show` or `htop` - make sure the memory has been extended
 
 > [!TIP]
-> To make `swapfile` autoenabled on the system startab, add following line into `/etc/fstab `:
+> To make the swap file automatically enabled on system startup, add the following line to `/etc/fstab`:
 > 
 > > [!WARNING]
 > > Before making the following changes, keep in mind that modifying `/etc/fstab` may cause the system to not boot properly if the external drive is detached!
