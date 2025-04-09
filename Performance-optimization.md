@@ -30,7 +30,7 @@ In this case, you can try to remove the contents of the `~/.twister/swarm` folde
 
 ## Memory
 
-### Extend memory by using swapfile
+### Extend memory by using a swap file
 
 > [!NOTE]
 > the permanent use of a swap file is not recommended, especially for single-board devices with integrated SSD storage; use this solution only if you want to extend the existing memory limits temporarily (e.g., to build something) without disabling the active `twisterd` process.
