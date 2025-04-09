@@ -22,4 +22,4 @@ Mine blocks and promote your services! This operation aims to store network meta
 > [!NOTE]
 > * twister ecosystem does not have an internal currency or market cost, the mining process is intended solely to store infrastructure data
 > * in contrast to regular publications distributed via the DHT, the mining process allows your promotional message to be permanently saved on the twister blockchain
-> * see also [twisterad](../twisterad) - CLI tool to rotate multiple twister ads on a single worker
+> * see also [twisterad](https://github.com/twisterarmy/twisterad) - CLI tool to rotate multiple twister ads on a single worker
