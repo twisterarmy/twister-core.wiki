@@ -43,3 +43,6 @@ MemoryHigh=256M
 MemoryMax=512M
 MemorySwapMax=512M
 ```
+* save and exit
+* `systemctl daemon-reload` - reload config
+* `systemctl restart twister` - restart service (where `twister` is your process name)
