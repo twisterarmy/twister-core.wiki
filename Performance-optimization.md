@@ -12,7 +12,7 @@ If you're a [network supporter](Support-the-network) and [mining blocks](Support
 
 ## Disk
 
-### Free additional disk space
+### Free additional space
 
 Before continuing with the options below, try to search for large files inside the user profile under which you are running the `twister-core` service:
 
