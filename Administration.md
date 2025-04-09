@@ -35,7 +35,7 @@ UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxx /mnt/sda1     ext4  defaults,noatime,rw,use
 
 Before continuing with the options below, try to search for large files inside the user profile under which you are running the `twister-core` service:
 
-1. `su twister` - login your `twister-core` account
+1. `su twister` - login to your `twister-core` account
 2. `find ~/.twister -type f -size +50M` - search for files larger than 50 MB
 3. watch for `.log` files in results to clean up and prioritize their management
 4. repeat steps 2-3 for the `/var/log/*` location
