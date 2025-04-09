@@ -12,6 +12,12 @@ If you're a [network supporter](Support-the-network) and [mining blocks](Support
 
 ## Disk
 
+### External drive for the profile data
+
+By default, `twisterd` will create a profile directory on the same drive where it is launched.
+
+If you are using a single-board device to run `twisterd` with default startup options, this could lead to many overwrite operations on the built-in SSD storage and reduce its lifespan. To resolve this, launch `./twisterd` with the `-datadir=DATA` [argument](Usage#cli-arguments), where `DATA` is an absolute path to your custom [profile data location](#profile-data). For example, you can specify a location on an external USB drive mounted that is easy to replace.
+
 ### Free additional space
 
 Before continuing with the options below, try to search for large files inside the user profile under which you are running the `twister-core` service:
