@@ -10,7 +10,7 @@ Typically, user data is created upon the first launch and stored in the home dir
 ### ~/.twister contents
 
 * `twister.conf` - stores `twisterd` launch options used instead of some [CLI arguments](#cli-arguments)
-* `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place (and backup it somewhere)!
+* `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place!
 
 ## CLI arguments
 
