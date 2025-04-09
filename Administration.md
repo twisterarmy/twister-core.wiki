@@ -91,4 +91,4 @@ MemorySwapMax=512M
 ```
 * save and exit
 * `systemctl daemon-reload` - do not forget to reload `systemd` configuration
-* `systemctl restart twister` - restart service (where `twister` is your process name)
+* `systemctl restart twister` - restart service (where `twister` is the actual service name)
