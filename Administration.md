@@ -78,7 +78,7 @@ If the `swapfile` is no longer in use, you can safely remove it:
 
 ### Limit memory usage for the twisterd process
 
-> [!INFO]
+> [!NOTE]
 > Low memory values may cause `twisterd` to become unresponsive to RPC requests or render your public peer unhelpful for the network!
 
 To forcefully restrict memory resources for `twisterd` process, add the following options to the `systemd` service:
