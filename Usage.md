@@ -1,6 +1,6 @@
 ## Profile location
 
-Typically, user data is stored in the home directory of the user who runs the `twisterd` process:
+Typically, user data is created upon the first launch and stored in the home directory of the user who runs the `twisterd` process:
 
 ``` bash
 /home/username/.twister
