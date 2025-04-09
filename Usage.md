@@ -1,22 +1,15 @@
-## Profile data
+## Launch
 
-Typically, user data is created upon the first launch and stored in the home directory of the user who runs the `twisterd` process:
+The twister node is usually launched from the same or a separate system user, and never from root.
+
+If you want to run it from a separate user, just create the user with `useradd -m twister`, then log in and build the `twister-core` inside this directory to have valid permissions out of the box.
+
+To launch, run following command:
 
 ``` bash
-/home/username/.twister
+./twister
 ```
-* to make this location visible in the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, ensure that hidden files are visible by using the `Ctrl+H` keyboard shortcut
-
-### ~/.twister contents
-
-* `/blocks`, `/chainstate` - blockchain data
-* `/database` - application state database
-* `/html` - default location for the [twister-html](https://github.com/twisterarmy/twister-html) web UI, may not be here if `twisterd` has been launched with the `-htmldir` [argument](#cli-arguments)
-* `debug.log` - contains recent RPC requests
-* `peers.dat` - the known peers database, along with the current network state, could be useful for initial connection to old peers without working [DNS seeds](https://twisterarmy.github.io/network) (by copying it into the new `twister-core` profile)
-* `twister.conf` - stores `twisterd` launch options used instead of some [CLI arguments](#cli-arguments)
-* `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place!
-* `.lock` - prevents `twisterd` from being launched twice at the same time
+* see [CLI arguments](#cli-arguments) for available startup options
 
 ## CLI arguments
 
@@ -91,3 +84,23 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 -rpcsslprivatekeyfile=file.pem         Server private key (default: server.pem)
 -rpcsslciphers=ciphers                 Acceptable ciphers (default: TLSv1+HIGH:!SSLv2:!aNULL:!eNULL:!AH:!3DES:@STRENGTH)
 ```
+
+## Profile data
+
+Typically, user data is created upon the first launch and stored in the home directory of the user who runs the `twisterd` process:
+
+``` bash
+/home/username/.twister
+```
+* to make this location visible in the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, ensure that hidden files are visible by using the `Ctrl+H` keyboard shortcut
+
+### ~/.twister contents
+
+* `/blocks`, `/chainstate` - blockchain data
+* `/database` - application state database
+* `/html` - default location for the [twister-html](https://github.com/twisterarmy/twister-html) web UI, may not be here if `twisterd` has been launched with the `-htmldir` [argument](#cli-arguments)
+* `debug.log` - contains recent RPC requests
+* `peers.dat` - the known peers database, along with the current network state, could be useful for initial connection to old peers without working [DNS seeds](https://twisterarmy.github.io/network) (by copying it into the new `twister-core` profile)
+* `twister.conf` - stores `twisterd` launch options used instead of some [CLI arguments](#cli-arguments)
+* `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place!
+* `.lock` - prevents `twisterd` from being launched twice at the same time
