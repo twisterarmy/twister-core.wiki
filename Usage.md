@@ -9,7 +9,7 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ## CLI arguments
 
-Run `twisterd` with following options:
+Optionally, run `twisterd` with following options:
 
 ``` bash
 -?                                     This help message
