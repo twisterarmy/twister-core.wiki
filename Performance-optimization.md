@@ -12,17 +12,17 @@ If you're a [network supporter](Support-the-network) and [mining blocks](Support
 
 Before continuing with the options below, try to search for large files inside the user profile under which you are running the `twister-core` service:
 
-``` bash
-find ~ -type f -size +50M
-```
-* watch for `.log` files in results to clean up and prioritize their management
+1. `su twister` - login your `twister-core` account
+2. `find ~/.twister -type f -size +50M` - search for files larger than 50 MB
+3. watch for `.log` files in results to clean up and prioritize their management
+4. repeat steps 2-3 for the `/var/log/*` location
 
 #### Clean up the profile cache
 
 > [!IMPORTANT]
 > This action is not recommended, as it drops peer exchange metadata and is useful only when you want to free up disk space without deleting the entire ~/profile directory!
 
-In this case, you can try to remove the contents of the `~/.twister/swarm` folder (after running systemctl stop twister-core), as it may grow over time and take up a lot of disk space on older service nodes.
+In this case, you can try to remove the contents of the `~/.twister/swarm` folder (after running `systemctl stop twister-core`), as it may grow over time and take up a lot of disk space on older service nodes.
 
 ## Memory
 
