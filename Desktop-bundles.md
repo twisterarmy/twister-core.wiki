@@ -1,6 +1,6 @@
 At this moment, there is no stable bundles available yet.
 
-However, some experimental _all-in-one_ builds, which include [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html) for desktop use, are available from the community
+However, some experimental _all-in-one_ builds, which include [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html) for desktop use, are available from the community.
 
 ## Flatpak
 
