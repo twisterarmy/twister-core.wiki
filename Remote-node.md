@@ -124,7 +124,7 @@ rpcssl=1
 > [!IMPORTANT]
 > For the RPC login, feel free to generate any credentials you like and it's better to make the values stronger than something like `qwerty`!
 
-Now exit from the current `twister` session:
+Now exit from the current user session:
 
 ``` bash
 exit
