@@ -1,10 +1,12 @@
 ## Desktop bundles
 
-At this moment, twister does not have stable bundles, but some experimental _all-in-one_ builds are already available by the community.
+At this moment, twister does not provide stable bundles, and the best practice is to build [twister-core](https://github.com/twisterarmy/twister-core#compiling) from the source.
+
+But some experimental _all-in-one_ builds (that include [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html)) are already available by the community.
 
 ### Flatpak
 
-Flatpak is the best option if you want to try twister p2p from the sandbox, without building [twister-core](https://github.com/twisterarmy/twister-core#compiling) from source.
+Flatpak is the best option if you want to try twister p2p from the sandbox, without building `twister-core` from source.
 
 * [Flatpak](https://github.com/twisterarmy/twister), [RC](https://github.com/twisterarmy/flathub/tree/twister-bundle) - in development: some features, such as mining and DHT, are not yet working properly
 
