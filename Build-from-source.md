@@ -43,5 +43,5 @@ sudo dnf install git autoconf automake libtool make\
 3. Launch twister
     - `cd twister-core` - make sure you're in the same directory where the compiled binary is located
     - `./twisterd` (or `./twisterd -port=28333` - if you want to be reachable for [seeds](https://twisterarmy.github.io/network))
-    - open http://user:pwd@127.0.0.1:28332
+    - open [http://user:pwd@127.0.0.1:28332](http://user:pwd@127.0.0.1:28332)
     - create your account!
