@@ -121,11 +121,13 @@ systemctl start twister
 
 ### Web UI
 
-1. Open following address in your browser: `https://SERVER_IP:28332/` (or use `http` if the TLS certificate is not in use)
+1. Open following address in your browser: `https://SERVER_IP:28332/`
+    * or use `http` if the TLS certificate is not in use
 2. Enter your `RPC_USER_NAME` and `RPC_PASSWORD` on the authorization dialog
 
 ### RPC API
 
 For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:28332` as you would when using the HTTP protocol.
 
-If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
+> [!NOTE]
+> If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
