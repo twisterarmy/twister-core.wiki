@@ -1,0 +1,12 @@
+## Desktop bundles
+
+At this moment, `twister-core` does not provide stable bundles, but some experimental builds are already available by the community:
+
+* [Flatpak](https://github.com/twisterarmy/twister) ([RC](https://github.com/twisterarmy/flathub/tree/twister-bundle)) - in development: some features, such as mining and DHT, are not yet working properly
+
+### Debian / Ubuntu
+
+Following DEB packages may work on the older LTS releases, with preinstalled [dependencies](https://github.com/twisterarmy/twister-core/blob/twisterarmy/doc/building-on-ubuntu-debian.md#dependnencies) ( require `libboost 1.74.0` on a board):
+
+* [amd64/deb (Jul 10, 2022)](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.2/twister-amd64.deb)
+* [armhf/deb (Dec 25, 2021)](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.1/twister-armhf.deb)
