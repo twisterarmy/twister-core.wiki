@@ -73,10 +73,25 @@ Now login to the system user created:
 su twister
 ```
 
-> [!NOTE]
-> Make sure you are in the `/home/twister` directory to continue
+### User environment setup
 
-Generate self-signed SSL certificate:
+> [!NOTE]
+> Make sure you are in the `/home/twister` directory, which was created in the previous steps, to continue
+
+#### Install twister-core
+
+Build `twisterd` from the `twister-core` sources inside this home, or simply copy the `twisterd` binary to a location within this directory.
+
+> [!NOTE]
+> If you are copying the binary, do not forget to give it execution permissions:
+> ``` bash
+> chmod +x path/to/twisterd
+> ```
+
+> [!IMPORTANT]
+> It is important to init `twisterd` from this user to apply the correct permissions for `systemd` process!
+
+#### Generate self-signed certificate
 
 ``` bash
 openssl req -x509\
@@ -86,6 +101,8 @@ openssl req -x509\
             -days 365 -nodes
 ```
 * with the example above, you will want to create a new certificate after `365` days!
+
+#### Setup RPC authorization
 
 Edit your `/home/twister/.twister/twister.conf` file:
 
