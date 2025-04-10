@@ -30,7 +30,9 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ## Backup
 
-Similar to a Bitcoin wallet, to backup (and restore) an account in twister, you should know its public key (username) and private key (password) that were previously registered on the twister blockchain (that also displayed when the account was created)
+Similar to a Bitcoin `wallet.dat`, twister manages your accounts using the `twisterwallet.dat`. 
+
+To backup a specified username (public key) in twister, you should know its password (private key) that was previously registered on the twister blockchain, which was also displayed in the success alert when the account was created.
 
 > [!IMPORTANT]
 > If you lose the private and public key pair, you will no longer be able to restore your account!
@@ -53,5 +55,3 @@ Optionally, you may archive the entire `.twister` folder or just copy `twisterwa
 ### How to store backup
 
 Similar to Bitcoin, you can keep your profile data in digital form (by using [KeePassXC](https://keepassxc.org/)) or you even can simply print the public/private key pair on paper.
-
-
