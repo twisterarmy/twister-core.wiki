@@ -1,4 +1,4 @@
-Remote running is useful in cases where you want to access twister from a mobile device or support the network by launching a public peer with a web UI.
+Remote node running is useful in cases where you want to access twister from a mobile device or support the network by launching a public peer with a web UI.
 
 ## Setup with CLI tool
 
