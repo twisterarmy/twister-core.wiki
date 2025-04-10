@@ -2,7 +2,7 @@ Remote node running is useful in cases where you want to access twister from a m
 
 ## Setup with CLI tool
 
-The simplest way to get started on Debian systems is by using the [twister-cli-installer](https://github.com/twisterarmy/twister-cli-installer) script. It provides guiding questions that helps you to build the `twister-core`, `twister-html`, and set up a self-signed TLS certificate for secure connection using the HTTPS protocol.
+The simplest way to get started on Debian systems is by using the [twister-cli-installer](https://github.com/twisterarmy/twister-cli-installer) script. It provides guiding questions that helps you to build the `twister-core`, `twister-html`, and set up a self-signed TLS certificate for secure connection.
 
 ## Manual setup
 
