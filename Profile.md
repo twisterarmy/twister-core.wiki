@@ -35,7 +35,7 @@ Similar to a Bitcoin, which uses `~/.bitcoin/wallet.dat`, twister manages your a
 To backup a specified username (public key) in twister, you should know its password (private key) that was previously registered on the twister blockchain, which was also displayed in the success alert when the account was created.
 
 > [!IMPORTANT]
-> If you lose the private and public key pair, you will no longer be able to restore your account!
+> If you lose the private / public key pair for account, you will no longer be able to restore it!
 
 ### Web UI
 
