@@ -1,6 +1,6 @@
 ## Desktop bundles
 
-At this moment, twister does not have stable bundles, but some experimental all-in-one builds are already available by the community:
+At this moment, twister does not have stable bundles, but some experimental _all-in-one_ builds are already available by the community:
 
 * [Flatpak](https://github.com/twisterarmy/twister) ([RC](https://github.com/twisterarmy/flathub/tree/twister-bundle)) - in development: some features, such as mining and DHT, are not yet working properly
 
