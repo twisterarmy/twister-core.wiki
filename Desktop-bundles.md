@@ -1,4 +1,4 @@
-At this moment, twister does not provide stable bundles, and the best practice is to [build twister-core from the source](https://github.com/twisterarmy/twister-core#compiling).
+At this moment, there is no stable bundles available, and the best practice is to build twister-core from the source.
 
 But some experimental _all-in-one_ builds (that include [twister-core](https://github.com/twisterarmy/twister-core) and [twister-html](https://github.com/twisterarmy/twister-html)) are already available by the community.
 
