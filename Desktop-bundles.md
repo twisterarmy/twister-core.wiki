@@ -15,5 +15,5 @@ The best option if you want to try twister p2p from the sandbox, without compill
 
 Following DEB packages may work with preinstalled [dependencies](https://github.com/twisterarmy/twister-core/blob/twisterarmy/doc/building-on-ubuntu-debian.md#dependnencies) (e.g. `libboost 1.74.0` on a board):
 
-* [amd64/deb (Jul 10, 2022)](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.2/twister-amd64.deb)
-* [armhf/deb (Dec 25, 2021)](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.1/twister-armhf.deb)
+* [amd64/deb](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.2/twister-amd64.deb) - based on `twister-core` TA edition `1.2` (Jul 10, 2022)
+* [armhf/deb](https://github.com/twisterarmy/twister-core/releases/download/twisterarmy-1.1/twister-armhf.deb) - based on `twister-core` TA edition `1.1` (Dec 25, 2021)
