@@ -30,7 +30,7 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ## Backup
 
-Similar to a Bitcoin `wallet.dat`, twister manages your accounts using the `twisterwallet.dat`. 
+Similar to a Bitcoin `~/.bitcoin/wallet.dat`, twister manages your accounts using the `~/.twister/twisterwallet.dat` file. 
 
 To backup a specified username (public key) in twister, you should know its password (private key) that was previously registered on the twister blockchain, which was also displayed in the success alert when the account was created.
 
