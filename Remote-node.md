@@ -15,8 +15,9 @@ ssh root@hostname
 Open `28332` port for the remote access:
 
 ``` bash
-ufw allow from <specified_ip> to any port 28332
+ufw allow from EXPECTED_REMOTE_IP to any port 28332
 ```
+* replace `EXPECTED_REMOTE_IP` with your value
 
 > [!NOTE]
 > The port may be different if you are running `twisterd` with a custom `-rpcport` argument value
