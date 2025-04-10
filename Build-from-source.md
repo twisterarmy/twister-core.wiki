@@ -1,4 +1,4 @@
-## Linux
+## Build on Fedora / Debian / Ubuntu
 
 > [!NOTE]
 > Tested on a pristine `amd64`, `armhf`:
