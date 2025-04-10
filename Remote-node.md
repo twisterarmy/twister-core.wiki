@@ -51,6 +51,7 @@ After=network.target
 Type=simple
 User=twister
 Group=twister
+WorkingDirectory=/home/twister
 ExecStart=/path/to/twisterd
 StandardOutput=file:/path-to/twister-debug.log
 StandardError=file:/path-to/twister-error.log
