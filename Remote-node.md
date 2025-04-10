@@ -149,7 +149,7 @@ systemctl start twister
 
 ### RPC API
 
-For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:28332` as you would when using the HTTP protocol.
+For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:28332` as you would when using the HTTP protocol; also, provide the actual scheme to connect.
 
 > [!NOTE]
 > If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
