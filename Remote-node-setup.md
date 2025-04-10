@@ -58,6 +58,7 @@ rpcsslcertificatechainfile=/home/twister/.twister/cert.pem
 rpcsslprivatekeyfile=/home/twister/.twister/key.pem
 rpcssl=1
 ```
+* replace `EXPECTED_REMOTE_IP`, `USER_NAME`, `PASSWORD` with your values
 
 > [!NOTE]
 > If you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
