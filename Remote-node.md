@@ -65,5 +65,5 @@ rpcssl=1
 * if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
 
 > [!IMPORTANT]
-> * the `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister public and private key - never use the latter outside your local client!
+> * the `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister public and private keys - never use the latter outside your local client!
 > * for the RPC login, feel free to generate any credentials you like and it's better to make the values stronger than `qwerty`
