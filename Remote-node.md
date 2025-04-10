@@ -55,11 +55,15 @@ Edit your `/home/twister/.twister/twister.conf` file:
 
 ```
 rpcallowip=EXPECTED_REMOTE_IP
-rpcuser=USER_NAME
-rpcpassword=PASSWORD
+rpcuser=RPC_USER_NAME
+rpcpassword=RPC_PASSWORD
 rpcsslcertificatechainfile=/home/twister/.twister/cert.pem
 rpcsslprivatekeyfile=/home/twister/.twister/key.pem
 rpcssl=1
 ```
-* replace `EXPECTED_REMOTE_IP`, `USER_NAME`, `PASSWORD` with your values
+* replace `EXPECTED_REMOTE_IP`, `RPC_USER_NAME`, `RPC_PASSWORD` with your values
 * if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
+
+> [!IMPORTANT]
+> * the `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister public and private key - never use the latter outside your local client!
+> * for the RPC login, feel free to generate any credentials you like and it's better to make the values stronger than `qwerty`
