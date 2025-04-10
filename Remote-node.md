@@ -137,7 +137,7 @@ From the current `root` session, launch our newly created `systemd` service (whi
 ``` bash
 systemctl start twister
 ```
-* `systemctl status twister` - check if everything is work
+* `systemctl status twister` - check if everything is working
 
 ## Testing remote connection
 
