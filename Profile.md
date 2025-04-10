@@ -17,3 +17,22 @@ Typically, user data is created upon the first launch and stored in the home dir
 * `twister.conf` - stores `twisterd` launch options used instead of some [CLI arguments](#cli-arguments)
 * `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place!
 * `.lock` - prevents `twisterd` from being launched twice at the same time
+
+## Profile backup
+
+Similar to Bitcoin wallet, to restore an account in twister, you should know your public key (username) and the private key (password).
+
+> [!IMPORTANT]
+> If you lose the private and public key pair, you will no longer be able to restore your account!
+
+### Additional files to backup
+
+An additional backup of the profile folder is not really required, as the blockchain and other data can be downloaded from the network during the initialization of a new wallet.
+
+Optionally, you may archive the entire `.twister` folder or just copy `twisterwallet.dat` to use your wallet on another twister node without having to import the public/private key pair in the web UI.
+
+### How to store backup
+
+Similar to Bitcoin, you can keep these credentials in digital form (by using [KeePassXC](https://keepassxc.org/)) or print them on paper and store them in a safe place.
+
+
