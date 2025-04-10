@@ -20,7 +20,7 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ## Backup
 
-Similar to Bitcoin wallet, to restore an account in twister, you should know your public key (username) and the private key (password).
+Similar to a Bitcoin wallet, to restore an account in twister, you should know its public key (username) and private key (password) that were previously registered on the Twister blockchain and displayed when the account was created.
 
 > [!IMPORTANT]
 > If you lose the private and public key pair, you will no longer be able to restore your account!
