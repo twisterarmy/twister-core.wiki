@@ -51,10 +51,14 @@ After=network.target
 Type=simple
 User=twister
 Group=twister
+# this option is not really necessary
 WorkingDirectory=/home/twister
+# provide real path or additional arguments here if wanted
 ExecStart=/path/to/twisterd
+# where to save the logs
 StandardOutput=file:/path-to/twister-debug.log
 StandardError=file:/path-to/twister-error.log
+# you may remove this option to capture the failure event
 Restart=on-failure
 
 [Install]
