@@ -7,7 +7,7 @@
 
 1. System dependencies
 ``` bash
-sudo apt install git automake autoconf build-essential libtool\
+sudo apt install git autoconf automake build-essential libtool\
                  libboost-all-dev libssl-dev libdb++-dev libminiupnpc-dev
 ```
 2. Build [twister-core](https://github.com/twisterarmy/twister-core)
