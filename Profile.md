@@ -48,10 +48,10 @@ To export your private key for an active user:
 
 An additional backup of the profile folder is not really required, as the blockchain and other data can be downloaded from the network during the initialization of a new wallet.
 
-Optionally, you may archive the entire `.twister` folder or just copy `twisterwallet.dat` to use your wallet on another twister node without having to import the public/private key pair in the web UI.
+Optionally, you may archive the entire `.twister` folder or just copy `twisterwallet.dat` to use your wallet on another twister node without having to download the blockchain or import the public/private key pair in the web UI.
 
 ### How to store backup
 
-Similar to Bitcoin, you can keep these credentials in digital form (by using [KeePassXC](https://keepassxc.org/)) or print them on paper and store them in a safe place.
+Similar to Bitcoin, you can keep your profile data in digital form (by using [KeePassXC](https://keepassxc.org/)) or you even can simply print the public/private key pair on paper.
 
 
