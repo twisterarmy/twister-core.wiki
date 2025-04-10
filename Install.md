@@ -4,11 +4,14 @@ At this moment, twister does not have stable bundles, but some experimental _all
 
 ### Flatpak
 
-Flatpak is the best option if you want to try twister p2p from the sandbox, without building its `twister-core` from source.
+Flatpak is the best option if you want to try twister p2p from the sandbox, without building [twister-core](https://github.com/twisterarmy/twister-core#compiling) from source.
 
 * [Flatpak](https://github.com/twisterarmy/twister), [RC](https://github.com/twisterarmy/flathub/tree/twister-bundle) - in development: some features, such as mining and DHT, are not yet working properly
 
 ### Debian / Ubuntu
+
+> [!NOTE]
+> The options below are not recommended, as depend on old libraries, but could be useful for some older systems.
 
 Following DEB packages may work on the older LTS releases, with preinstalled [dependencies](https://github.com/twisterarmy/twister-core/blob/twisterarmy/doc/building-on-ubuntu-debian.md#dependnencies) ( require `libboost 1.74.0` on a board):
 
