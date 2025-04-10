@@ -9,6 +9,10 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ### ~/.twister contents
 
+> [!IMPORTANT]
+> Do not manually operate with the following files without understanding what you are doing!\
+> If you want to modify something or copy the entire folder, first stop the active `twisterd` process using `systemd` API or by clicking the `Exit` button on the [Network page](http://127.0.0.1:28332/network.html).
+
 * `/blocks`, `/chainstate` - blockchain data
 * `/database` - application state database
 * `/html` - default location for the [twister-html](https://github.com/twisterarmy/twister-html) web UI, may not be here if `twisterd` has been launched with the `-htmldir` [argument](#cli-arguments)
@@ -20,7 +24,7 @@ Typically, user data is created upon the first launch and stored in the home dir
 
 ## Backup
 
-Similar to a Bitcoin wallet, to restore an account in twister, you should know its public key (username) and private key (password) that were previously registered on the Twister blockchain and displayed when the account was created.
+Similar to a Bitcoin wallet, to backup (and restore) an account in twister, you should know its public key (username) and private key (password) that were previously registered on the twister blockchain (that also displayed when the account was created)
 
 > [!IMPORTANT]
 > If you lose the private and public key pair, you will no longer be able to restore your account!
