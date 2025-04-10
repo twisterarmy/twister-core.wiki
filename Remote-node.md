@@ -40,7 +40,7 @@ useradd -m twister
 #### Create systemd unit
 
 It is useful to operate remote `twisterd` process with `systemd`. 
-Let's create its unit configuration: 
+Let's create its configuration file: 
 
 ``` /etc/systemd/system/twister-seeder.service
 # /etc/systemd/system/twister-seeder.service
