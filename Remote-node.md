@@ -101,7 +101,7 @@ rpcssl=1
 * if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
 
 > [!CAUTION]
-> The `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister wallet keys - never use the latter outside your local client!
+> The `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister wallet keys - never use the latter for any kind of client authorization!
 
 > [!IMPORTANT]
 > For the RPC login, feel free to generate any credentials you like and it's better to make the values stronger than something like `qwerty`!
@@ -135,3 +135,7 @@ For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:
 
 > [!NOTE]
 > If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
+
+## Troubleshooting
+
+* in some cases, try launch `twisterd` with `-rpcssl` argument, instead of defining it in the `twister.conf` file 
