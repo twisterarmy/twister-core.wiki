@@ -108,7 +108,7 @@ Now exit from the current `twister` session:
 exit
 ```
 
-## Launch twisterd
+### Launch twisterd
 
 From the current `root` session, launch our newly created `systemd` service (which will start the `twisterd` process from the `twister` user):
 
