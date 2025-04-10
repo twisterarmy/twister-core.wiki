@@ -18,14 +18,23 @@ Typically, user data is created upon the first launch and stored in the home dir
 * `twisterwallet.dat` - contains user private keys, it is same as `wallet.dat` in Bitcon, keep in safe place!
 * `.lock` - prevents `twisterd` from being launched twice at the same time
 
-## Profile backup
+## Backup
 
 Similar to Bitcoin wallet, to restore an account in twister, you should know your public key (username) and the private key (password).
 
 > [!IMPORTANT]
 > If you lose the private and public key pair, you will no longer be able to restore your account!
 
-### Additional files to backup
+### Web UI
+
+To export your private key for an active user:
+
+1. navigate to the [Home page](http://127.0.0.1:28332/home.html)
+2. select from the main menu `Setup account`
+3. press `Secret Key` button
+4. your private key will be displayed below
+
+### Files to backup
 
 An additional backup of the profile folder is not really required, as the blockchain and other data can be downloaded from the network during the initialization of a new wallet.
 
