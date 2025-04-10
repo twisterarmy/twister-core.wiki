@@ -97,8 +97,9 @@ rpcsslcertificatechainfile=/home/twister/.twister/cert.pem
 rpcsslprivatekeyfile=/home/twister/.twister/key.pem
 rpcssl=1
 ```
-* replace `EXPECTED_REMOTE_IP`, `RPC_USER_NAME`, `RPC_PASSWORD` with your values
+* replace `EXPECTED_REMOTE_IP`, `RPC_USER_NAME`, `RPC_PASSWORD` with your values;
 * if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
+* when using a connection setup with SSL enabled, in some cases, try launching `twisterd` with the `-rpcssl` argument instead of defining it in the `twister.conf` file.
 
 > [!CAUTION]
 > The `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister wallet keys - never use the latter for any kind of client authorization!
@@ -135,7 +136,3 @@ For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:
 
 > [!NOTE]
 > If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
-
-## Troubleshooting
-
-* when using a connection setup with SSL enabled, in some cases, try launching `twisterd` with the `-rpcssl` argument instead of defining it in the `twister.conf` file.
