@@ -12,6 +12,8 @@ Login to the remote server as `root` with SSH:
 ssh root@hostname
 ```
 
+### Firewall configuration
+
 Open `28332` port for the remote access:
 
 ``` bash
@@ -25,13 +27,42 @@ ufw allow from EXPECTED_REMOTE_IP to any port 28332
 > [!TIP]
 > If you have a dynamic client IP, take a look at [Yggdrasil](https://yggdrasil-network.github.io/), which allows you to generate a permanent static IPv6 address for the local network and whitelist it in the firewall rules; in this case, you may also skip the TLS connection setup, as Yggdrasil encrypts all traffic, including plain HTTP traffic that comes through its tun interface.
 
+### System
+
+#### Create system user
+
 Create separated system user for `twisterd` process:
 
 ``` bash
 useradd -m twister
 ```
 
-Then login to it:
+#### Create systemd unit
+
+It is useful to operate remote `twisterd` process with `systemd`. 
+Let's create its unit configuration: 
+
+``` /etc/systemd/system/twister-seeder.service
+# /etc/systemd/system/twister-seeder.service
+[Unit]
+After=network.target
+
+[Service]
+Type=simple
+User=twister
+Group=twister
+ExecStart=/path/to/twisterd
+StandardOutput=file:/path-to/twister-debug.log
+StandardError=file:/path-to/twister-error.log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+* `systemctl daemon-reload` - apply `systemd` update
+* `systemctl enable twister` - launch `twisterd` on system startup
+
+Now login to the system user created:
 
 ``` bash
 su twister
@@ -65,7 +96,24 @@ rpcssl=1
 * if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
 
 > [!CAUTION]
-> The `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister public and private keys - never use the latter outside your local client!
+> The `RPC_USER_NAME` and `RPC_USER_NAME` values are not same as your twister wallet keys - never use the latter outside your local client!
 
 > [!IMPORTANT]
 > For the RPC login, feel free to generate any credentials you like and it's better to make the values stronger than something like `qwerty`!
+
+Now exit from the current `twister` session:
+
+``` bash
+exit
+```
+
+## Launch twisterd
+
+From the current `root` session, launch our newly created `systemd` service (which will start the `twisterd` process from the `twister` user):
+
+``` bash
+systemctl start twister
+```
+* `systemctl status twister` - check if everything is work
+* now try to connect from the remote host to `https://SERVER_IP:28332/` (or use `http` if the TLS certificate is not in use)
+* enter your `RPC_USER_NAME` and `RPC_PASSWORD` on the authorization dialog.
