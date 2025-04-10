@@ -1,12 +1,16 @@
 ## Profile data
 
+> [!CAUTION]
+> * never share your private key or any profile data with others!
+> * you cannot change your private key as it is permanently stored on the twister blockchain.
+
 Typically, user data is created upon the first launch and stored in the home directory of the user who runs the `twisterd` process:
 
 ``` bash
 /home/username/.twister
 ```
 > [!TIP]
-> The hidden files may be invisible by default!\
+> The hidden files may be invisible by default.\
 > In the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, you can toggle the visibility of hidden files by using the `Ctrl+H` keyboard shortcut.
 
 ### ~/.twister contents
@@ -38,7 +42,7 @@ To export your private key for an active user:
 1. navigate to the [Home page](http://127.0.0.1:28332/home.html)
 2. select from the main menu `Setup account`
 3. press `Secret Key` button
-4. your private key will be displayed below
+4. your private key will be displayed below, copy it to a safe place.
 
 ### Files to backup
 
