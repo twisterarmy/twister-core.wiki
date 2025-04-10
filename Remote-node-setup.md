@@ -39,14 +39,16 @@ su twister
 > [!NOTE]
 > Make sure you are in the `/home/twister` directory to continue
 
-Generate self-signed SSL
+Generate self-signed SSL certificate:
 
 ``` bash
-openssl req -x509 -newkey rsa:4096 -keyout $HOME/.twister/key.pem -out $HOME/.twister/cert.pem -days 365 -nodes
+openssl req -x509\
+            -newkey rsa:4096\
+            -keyout /home/twister/.twister/key.pem\
+            -out /home/twister/.twister/cert.pem\
+            -days 365 -nodes
 ```
-
-> [!NOTE]
-> In the example above, you will want to create a new certificate after 365 days!
+* with the example above, you will want to create a new certificate after `365` days!
 
 Edit your `/home/twister/.twister/twister.conf` file:
 
@@ -59,6 +61,4 @@ rpcsslprivatekeyfile=/home/twister/.twister/key.pem
 rpcssl=1
 ```
 * replace `EXPECTED_REMOTE_IP`, `USER_NAME`, `PASSWORD` with your values
-
-> [!NOTE]
-> If you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
+* if you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
