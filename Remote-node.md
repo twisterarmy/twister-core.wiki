@@ -14,7 +14,7 @@ ssh root@hostname
 
 ### Firewall configuration
 
-Open `28332` port for the remote access:
+Open `28332` port for the external access:
 
 ``` bash
 ufw allow from EXPECTED_REMOTE_IP to any port 28332
