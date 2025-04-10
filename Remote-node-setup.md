@@ -1,6 +1,6 @@
 Remote running is useful in cases where you want to access twister from a mobile device or support the network by launching a public peer with a web UI.
 
-## Autosetup tool
+## Setup with CLI tool
 
 The simplest way to get started on Debian systems is by using the [twister-cli-installer](https://github.com/twisterarmy/twister-cli-installer) script. It provides guiding questions that helps you to build the `twister-core`, `twister-html`, and set up a self-signed TLS certificate for secure connection using the HTTPS protocol.
 
