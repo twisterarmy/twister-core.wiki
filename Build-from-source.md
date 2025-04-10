@@ -1,7 +1,7 @@
 ## Fedora / Debian / Ubuntu
 
 > [!NOTE]
-> Tested on a pristine:
+> Tested on a pristine `amd64`, `armhf`:
 > * Debian 12
 > * Fedora 41
 > * Ubuntu
