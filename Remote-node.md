@@ -116,5 +116,16 @@ From the current `root` session, launch our newly created `systemd` service (whi
 systemctl start twister
 ```
 * `systemctl status twister` - check if everything is work
-* now try to connect from the remote host to `https://SERVER_IP:28332/` (or use `http` if the TLS certificate is not in use)
-* enter your `RPC_USER_NAME` and `RPC_PASSWORD` on the authorization dialog.
+
+## Testing remote connection
+
+### Web UI
+
+1. Open following address in your browser: `https://SERVER_IP:28332/` (or use `http` if the TLS certificate is not in use)
+2. Enter your `RPC_USER_NAME` and `RPC_PASSWORD` on the authorization dialog
+
+### RPC API
+
+For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:28332` as you would when using the HTTP protocol.
+
+If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
