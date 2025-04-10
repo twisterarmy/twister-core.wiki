@@ -29,3 +29,35 @@ Create separated system user for `twisterd` process:
 ``` bash
 useradd -m twister
 ```
+
+Then login to it:
+
+``` bash
+su twister
+```
+
+> [!NOTE]
+> Make sure you are in the `/home/twister` directory to continue
+
+Generate self-signed SSL
+
+``` bash
+openssl req -x509 -newkey rsa:4096 -keyout $HOME/.twister/key.pem -out $HOME/.twister/cert.pem -days 365 -nodes
+```
+
+> [!NOTE]
+> In the example above, you will want to create a new certificate after 365 days!
+
+Edit your `/home/twister/.twister/twister.conf` file:
+
+```
+rpcallowip=EXPECTED_REMOTE_IP
+rpcuser=USER_NAME
+rpcpassword=PASSWORD
+rpcsslcertificatechainfile=/home/twister/.twister/cert.pem
+rpcsslprivatekeyfile=/home/twister/.twister/key.pem
+rpcssl=1
+```
+
+> [!NOTE]
+> If you have a dynamic client IP, you may use `*` as the `rpcallowip` value, but this option is not recommended without additional firewall rules!
