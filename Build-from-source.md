@@ -31,7 +31,8 @@ sudo dnf install git autoconf automake libtool make\
     - `git clone https://github.com/twisterarmy/twister-core.git`
     - `cd twister-core`
     - `./autotool.sh`
-    - `./configure` (on ARM architectures, run: `./configure --with-boost-libdir=/usr/lib/arm-linux-gnueabihf --disable-sse2`)
+    - `./configure`
+      - ARM only: `./configure --with-boost-libdir=/usr/lib/arm-linux-gnueabihf --disable-sse2`
     - `make`
 2. Setup [twister-html](https://github.com/twisterarmy/twister-html) (web UI)
     - `mkdir ~/.twister`
