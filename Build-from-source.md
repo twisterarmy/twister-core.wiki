@@ -7,7 +7,8 @@
 
 1. System dependencies
 ``` bash
-sudo apt install git autoconf libtool build-essential libboost-all-dev libssl-dev libdb++-dev libminiupnpc-dev automake
+sudo apt install git automake autoconf libtool build-essential\
+                 libboost-all-dev libssl-dev libdb++-dev libminiupnpc-dev
 ```
 2. Build [twister-core](https://github.com/twisterarmy/twister-core)
     - `sudo useradd -m twister` - create new user with home directory (set password with `sudo passwd twister`)
