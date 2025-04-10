@@ -27,5 +27,5 @@ sudo apt install git autoconf automake build-essential libtool\
 4. Launch twister
     - `cd twister-core`
     - `./twisterd` (or `./twisterd -port=28333` - if you want to be reachable for [seeds](https://twisterarmy.github.io/network))
-    - open http://user:pwd@127.0.0.1:28332/index.html
+    - open http://user:pwd@127.0.0.1:28332
     - create your account!
