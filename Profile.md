@@ -2,7 +2,7 @@
 
 > [!CAUTION]
 > * never share your private key or any profile data with others!
-> * you cannot change your private key as it is permanently stored on the twister blockchain.
+> * you cannot change your credentials on leak, as permanently stored on the blockchain
 
 Typically, user data is created upon the first launch and stored in the home directory of the user who runs the `twisterd` process:
 
