@@ -5,7 +5,9 @@ Typically, user data is created upon the first launch and stored in the home dir
 ``` bash
 /home/username/.twister
 ```
-* to make this location visible in the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, ensure that hidden files are visible by using the `Ctrl+H` keyboard shortcut
+> [!TIP]
+> The hidden files may be invisible by default!\
+> In the [Nautilus](https://apps.gnome.org/en/Nautilus/) file manager, you can toggle the visibility of hidden files by using the `Ctrl+H` keyboard shortcut.
 
 ### ~/.twister contents
 
