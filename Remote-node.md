@@ -138,4 +138,4 @@ For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:
 
 ## Troubleshooting
 
-* hen using a connection setup with SSL enabled, in some cases, try launching `twisterd` with the `-rpcssl` argument instead of defining it in the `twister.conf` file.
+* when using a connection setup with SSL enabled, in some cases, try launching `twisterd` with the `-rpcssl` argument instead of defining it in the `twister.conf` file.
