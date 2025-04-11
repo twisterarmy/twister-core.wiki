@@ -13,7 +13,8 @@ Yggdrasil can be useful in situations when you want to:
 * create a permanent IPv6 address in the `0200::/7` range (based on the private key) to set up a remote peer or firewall for whitelisting;
 * run a public peer (accessible to other twister nodes connected to the Yggdrasil network) without needing a dedicated Internet IP address and port forwarding.
 
-Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with those technologies.
+> [!IMPORTANT] 
+> Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with those technologies.
 
 ## How to use
 
