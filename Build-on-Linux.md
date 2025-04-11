@@ -32,7 +32,7 @@ sudo dnf install git autoconf automake libtool make\
     - `cd twister-core`
     - `./autotool.sh`
     - `./configure`
-      - ARM only: `./configure --with-boost-libdir=/usr/lib/arm-linux-gnueabihf --disable-sse2`
+        - ARM only: `./configure --with-boost-libdir=/usr/lib/arm-linux-gnueabihf --disable-sse2`
     - `make`
 2. Setup [twister-html](https://github.com/twisterarmy/twister-html) (web UI)
     - `mkdir ~/.twister`
@@ -44,4 +44,5 @@ sudo dnf install git autoconf automake libtool make\
     - `cd twister-core` - make sure you're in the same directory where the compiled binary is located
     - `./twisterd` (or `./twisterd -port=28333` - if you want to be reachable for [seeds](https://twisterarmy.github.io/network))
     - open [http://user:pwd@127.0.0.1:28332](http://user:pwd@127.0.0.1:28332)
+        - optionally, skip the `user:pwd` credentials and log in using the authorization dialog
     - create your account!
