@@ -25,7 +25,7 @@ ufw allow from EXPECTED_REMOTE_IP to any port 28332
 Enable the firewall:
 
 > [!CAUTION]
-> If you're enabling `ufw` for the first time, make sure that port `22` (`ssh`) is in the whitelist to prevent connectivity issues!
+> If you're enabling `ufw` for the first time, before continuing with the next command, make sure that port `22` (`ssh`) is in the whitelist to prevent connectivity issues!
 
 ``` bash
 ufw enable
