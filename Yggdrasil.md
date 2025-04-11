@@ -39,8 +39,6 @@ If you don't see any connections from the `0200::/7` range yet, visit the [commu
 > ./twisterd -externalip=[HOST]
 > ```
 > * to get your current Yggdrasil `[HOST]`, run: `sudo yggdrasilctl getself`
->
-> To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag
 
 ### Connect specified peer only
 
@@ -61,6 +59,14 @@ By launching `twisterd` with the following example, your peer will listen for co
 ./twisterd -bind=[HOST]:PORT
 ```
 * to get your current Yggdrasil `[HOST]`, run: `sudo yggdrasilctl getself`
+
+### Disable IPv4 connections
+
+To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag:
+
+``` bash
+./twisterd -onlynet=IPv6
+```
 
 ## See also
 
