@@ -184,7 +184,7 @@ ssh-copy-id twister@REMOTE_HOST_IP
 * where `REMOTE_HOST_IP` is the host IP of your remote twister node
 * provide the `-p` argument if your host is configured to use a non-default SSH port (other than `22`)
 
-### Improve public node security
+### Improve security
 
 #### Use strong RPC credentials
 
