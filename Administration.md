@@ -96,3 +96,10 @@ MemorySwapMax=512M
 * save and exit
 * `systemctl daemon-reload` - do not forget to reload `systemd` configuration
 * `systemctl restart twister` - restart service (where `twister` is the actual service name)
+
+## Useful CLI tools
+
+* `sensors` (`apt install lm-sensors`) - show current CPU temperature (useful for miners)
+* `htop`, `btop` - system totals monitor
+* `df -h` - show disk usage summary
+* `find / -type f -size +50M` - find large files (provide your path and size)
