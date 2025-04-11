@@ -24,7 +24,7 @@ However, if you are using the `twister-core` from the [miguelfreitas branch](htt
 
 ### Connect to all twister peers
 
-By launching `twisterd` without additional arguments, you will be able to connect to all network adapters, including the Yggdrasil one.
+By launching `twisterd` without additional arguments, you will be able to connect to all network interfaces, including the Yggdrasil one.
 
 If you don't see any connections from the `0200::/7` range yet, visit the [community website](https://twisterarmy.github.io/network#public-peers) and find any peer from the list. After that, copy its `[host]:port` into the `Force connection to peer` field on the web UI [Network page](http://127.0.0.1:28332/network.html).
 
