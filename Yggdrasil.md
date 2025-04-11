@@ -14,7 +14,7 @@ Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your
 
 If you are using `twister-core` from the [twisterarmy branch](https://github.com/twisterarmy/twister-core), no additional steps are needed, as it already has the IPv6 enabled out of the box.
 
-However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must first configure twister with the option `--enable-ipv6` (see `./configure --help` for details) and then rebuild `twisterd`.
+However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must configure it with the option `--enable-ipv6` (see `./configure --help` for details), then rebuild `twisterd`.
 
 ## Connect twister peers
 
