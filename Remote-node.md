@@ -184,6 +184,28 @@ ssh-copy-id twister@REMOTE_HOST_IP
 * where `REMOTE_HOST_IP` is the host IP of your remote twister node
 * provide the `-p` argument if your host is configured to use a non-default SSH port (other than `22`)
 
+### Improve public node security
+
+#### Use strong RPC credentials
+
+Do not use the default `user:pwd` for public twister node. Consider using random, strong RPC login credentials when any of your ports are open to external connections.
+
+#### Run public peer with secure options
+
+If you do not plan to use a remote node with an account, run `twisterd` with the `-public_server_mode` argument to restrict unsafe commands (e.g., wallet operations).
+
+#### Install file2ban daemon
+
+If you are running a public peer server with remote control through SSH, consider installing the [fail2ban](http://www.fail2ban.org/) daemon, which will block connections to port `22` (or another port) after an invalid login attempt (for `15` minutes by default).
+
+#### Randomize ports
+
+Use a non-default SSH port to confuse bots and prevent your logs from growing.
+
+#### Prioritize using a firewall
+
+Configure firewall/iptables rules to restrict access by using only whitelisted values.
+
 ### Remote host administration
 
 Refer to the Administration page for a useful collection of CLI recipes!
