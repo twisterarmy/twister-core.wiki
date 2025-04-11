@@ -1,0 +1,11 @@
+[Yggdrasil](https://yggdrasil-network.github.io/) is a decentralized IPv6 overlay network that provides an additional level of privacy for peer-to-peer connections.
+
+According to the original [README](https://github.com/yggdrasil-network/yggdrasil-go#introduction):
+
+> Yggdrasil is an early-stage implementation of a fully end-to-end encrypted IPv6 network. It is lightweight, self-arranging, supported on multiple platforms and allows pretty much any IPv6-capable application to communicate securely with other Yggdrasil nodes. Yggdrasil does not require you to have IPv6 Internet connectivity - it also works over IPv4.
+
+## Usage purposes
+
+Like Tor, Yggdrasil can be useful in situations where you want to hide your real IP address from other twister peers or run a public twister peer (accessible to other Yggdrasil nodes) without needing a dedicated Internet IP address and port forwarding.
+
+Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities in that context.
