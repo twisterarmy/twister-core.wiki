@@ -194,7 +194,7 @@ Do not use the default `user:pwd` for the remote twister node. Consider using ra
 
 If you do not plan to use a remote node with an account, run `twisterd` with the `-public_server_mode` argument to restrict unsafe commands (e.g., wallet operations).
 
-#### Install file2ban
+#### Install fail2ban
 
 If you are running a public peer server with remote control through SSH, consider installing the [fail2ban](http://www.fail2ban.org/) daemon, which will block connections to port `22` (or another port) after an invalid login attempt (for `15` minutes by default).
 
