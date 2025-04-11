@@ -84,6 +84,7 @@ Now login to the system user created:
 ``` bash
 su twister
 ```
+* navigate to the home directory by using the `cd` command without arguments
 
 ### User environment setup
 
