@@ -188,7 +188,7 @@ ssh-copy-id twister@REMOTE_HOST_IP
 
 #### Use strong RPC credentials
 
-Do not use the default `user:pwd` for public twister node. Consider using random, strong RPC login credentials when any of your ports are open to external connections.
+Do not use the default `user:pwd` for the remote twister node. Consider using random, strong RPC login credentials when any of your ports are open to external connections.
 
 #### Run public peer with secure options
 
