@@ -9,3 +9,8 @@ According to the original [README](https://github.com/yggdrasil-network/yggdrasi
 Like Tor, Yggdrasil can be useful in situations where you want to hide your real IP address from other (twister) peers or run a public peer (accessible to other twister nodes connected to the Yggdrasil network) without needing a dedicated Internet IP address and port forwarding.
 
 Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with technologies like Tor and I2P.
+
+## See also
+
+* [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network
+* [yggmail](https://github.com/neilalexander/yggmail) - end-to-end encrypted email for the mesh networking age
