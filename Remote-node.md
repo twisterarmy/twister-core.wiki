@@ -172,7 +172,7 @@ For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:
 
 ## Final tips
 
-### Login remote host without password
+### SSH login without password
 
 You can simply log in to the remote host account using your SSH key instead of the system user password.
 
