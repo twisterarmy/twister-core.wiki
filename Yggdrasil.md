@@ -35,6 +35,8 @@ If you don't see any connections from the `0200::/7` range yet, visit the [commu
 > ./twisterd -externalip=[HOST]
 > ```
 > * to get your current Yggdrasil `[HOST]`, run: `sudo yggdrasilctl getself`
+>
+> To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag
 
 ### Connect to the specified peer only
 
