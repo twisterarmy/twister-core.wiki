@@ -92,7 +92,7 @@ su twister
 
 #### Install twister-core
 
-Build `twisterd` from the `twister-core` sources inside this home, or simply copy the `twisterd` binary to `/home/twister/twister-core/twisterd` directory (as shown in the `ExecStart` option of the `systemd` configuration file above).
+Build `twisterd` from the `twister-core` sources inside this home, or simply copy the `twisterd` binary to `/home/twister/twister-core/twisterd` directory (as expected in the `ExecStart` option above).
 
 > [!NOTE]
 > If you are copying the binary, do not forget to give it execution permissions:
