@@ -22,7 +22,7 @@ If you are using `twister-core` from the [twisterarmy branch](https://github.com
 
 However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must configure it with the option `--enable-ipv6` (see `./configure --help` for details), then rebuild `twisterd`.
 
-### Connect to all peers
+### Connect all peers
 
 By launching `twisterd` without additional arguments, you will be able to connect to all network interfaces, including the Yggdrasil one.
 
@@ -38,7 +38,7 @@ If you don't see any connections from the `0200::/7` range yet, visit the [commu
 >
 > To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag
 
-### Connect to specified peer only
+### Connect specified peer only
 
 Run `twisterd` with `-connect=[HOST]:PORT` argument, where the `HOST:PORT` is the target host you want to connect to:
 
