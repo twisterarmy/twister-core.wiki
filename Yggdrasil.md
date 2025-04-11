@@ -16,11 +16,13 @@ Yggdrasil can be useful in situations when you want to:
 > [!IMPORTANT] 
 > Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with those technologies.
 
-## How to use
+## IPv6 support
 
 If you are using `twister-core` from the [twisterarmy branch](https://github.com/twisterarmy/twister-core), no additional steps are needed, as it already has the IPv6 enabled out of the box.
 
 However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must configure it with the option `--enable-ipv6` (see `./configure --help` for details), then rebuild `twisterd`.
+
+## Usage examples
 
 ### Connect all peers
 
