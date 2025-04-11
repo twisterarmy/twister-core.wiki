@@ -55,8 +55,8 @@ useradd -m twister
 It is useful to operate remote `twisterd` process with `systemd`. 
 Let's create its configuration file: 
 
-``` /etc/systemd/system/twister-seeder.service
-#/etc/systemd/system/twister-seeder.service
+``` /etc/systemd/system/twister.service
+#/etc/systemd/system/twister.service
 [Unit]
 After=network.target
 
