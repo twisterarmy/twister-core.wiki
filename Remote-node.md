@@ -20,9 +20,22 @@ Open `28332` port for the external access:
 ufw allow from EXPECTED_REMOTE_IP to any port 28332
 ```
 * replace `EXPECTED_REMOTE_IP` with your value
+* the port `28332` may be different if you are running `twisterd` with a custom `-rpcport` argument value
 
-> [!NOTE]
-> The port may be different if you are running `twisterd` with a custom `-rpcport` argument value
+Enable the firewall:
+
+> [!CAUTION]
+> If you're enabling `ufw` for the first time, make sure that port `22` (`ssh`) is in the whitelist to prevent connectivity issues!
+
+``` bash
+ufw enable
+```
+
+Check firewall status:
+
+``` bash
+ufw status
+```
 
 > [!TIP]
 > If you have a dynamic client IP, take a look at [Yggdrasil](https://yggdrasil-network.github.io/), which allows you to generate a permanent static IPv6 address for the local network and whitelist it in the firewall rules; in this case, you may also skip the TLS connection setup, as Yggdrasil encrypts all traffic, including plain HTTP traffic that comes through its tun interface.
