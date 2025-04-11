@@ -22,11 +22,22 @@ If you are using `twister-core` from the [twisterarmy branch](https://github.com
 
 However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must configure it with the option `--enable-ipv6` (see `./configure --help` for details), then rebuild `twisterd`.
 
-## Connect twister peers
+### Connect to all twister peers
 
 By launching `twisterd` without additional arguments, you will be able to connect to all network adapters, including the Yggdrasil one.
 
 If you don't see any connections from the `0200::/7` range yet, visit the [community website](https://twisterarmy.github.io/network#public-peers) and find any peer from the list. After that, copy its `[host]:port` into the `Force connection to peer` field on the web UI [Network page](http://127.0.0.1:28332/network.html).
+
+### Connect only to the specified peer
+
+Run `twisterd` with `-connect=HOST:PORT` argument, where the `HOST:PORT` is the target host you want to connect to:
+
+``` bash
+./twisterd -connect=[300:17a8:aabf:108f::33]:28333
+```
+
+> [!NOTE]
+> This option disables finding peers using DNS lookup (the `-dnsseed` argument will be ignored)
 
 ## See also
 
