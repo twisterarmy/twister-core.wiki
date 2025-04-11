@@ -6,9 +6,14 @@ According to the original [README](https://github.com/yggdrasil-network/yggdrasi
 
 ## Usage purposes
 
-Like Tor, Yggdrasil can be useful in situations where you want to hide your real IP address from other (twister) peers or run a public peer (accessible to other twister nodes connected to the Yggdrasil network) without needing a dedicated Internet IP address and port forwarding.
+Yggdrasil can be useful in situations when you want to:
+* hide your real IP address from other (twister) peers;
+* bypass ISPs or global firewalls in censored areas;
+* build a custom route to the VPN, I2P or Tor proxy;
+* create a permanent IPv6 address in the `0200::/7` range (based on the private key) to set up a remote peer or firewall for whitelisting;
+* run a public peer (accessible to other twister nodes connected to the Yggdrasil network) without needing a dedicated Internet IP address and port forwarding.
 
-Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with technologies like Tor and I2P.
+Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with those technologies.
 
 ## How to use
 
@@ -26,3 +31,4 @@ If you don't see any connections from the `0200::/7` range yet, visit the [commu
 
 * [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network
 * [yggmail](https://github.com/neilalexander/yggmail) - end-to-end encrypted email for the mesh networking age
+* [Alfis DNS](https://github.com/Revertron/Alfis/) - peer-to-peer alternative to centralized DNS providers to launch free, independent DNS seeder for the twister network 
