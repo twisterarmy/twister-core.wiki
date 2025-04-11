@@ -184,6 +184,6 @@ ssh-copy-id twister@REMOTE_HOST_IP
 * where `REMOTE_HOST_IP` is the host IP of your remote twister node
 * provide the `-p` argument if your host is configured to use a non-default SSH port (other than `22`)
 
-### Useful CLI tools
+### Remote host administration
 
-Refer to the Administration page for a useful collection of CLI commands!
+Refer to the Administration page for a useful collection of CLI recipes!
