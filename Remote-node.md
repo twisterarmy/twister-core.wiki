@@ -56,7 +56,6 @@ It is useful to operate remote `twisterd` process with `systemd`.
 Let's create its configuration file: 
 
 ``` /etc/systemd/system/twister.service
-#/etc/systemd/system/twister.service
 [Unit]
 After=network.target
 
@@ -67,10 +66,10 @@ Group=twister
 # this option is not really necessary
 WorkingDirectory=/home/twister
 # provide real path or additional arguments here if wanted
-ExecStart=/path/to/twisterd
+ExecStart=/home/twister/twister-core/twisterd
 # where to save the logs
-StandardOutput=file:/path/to/twister-debug.log
-StandardError=file:/path/to/twister-error.log
+StandardOutput=file:/home/twister/twisterd-debug.log
+StandardError=file:/home/twister/twisterd-error.log
 # you may remove this option to capture the failure event
 Restart=on-failure
 
