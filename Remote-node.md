@@ -106,6 +106,9 @@ Build `twisterd` from the `twister-core` sources inside this home, or simply cop
 
 #### Generate self-signed certificate
 
+> [!NOTE]
+> You may skip this step if you're using a connection within your local network or if you're connected through encrypted tunnels like a VPN or [Yggdrasil](https://yggdrasil-network.github.io/)
+
 ``` bash
 openssl req -x509\
             -newkey rsa:4096\
