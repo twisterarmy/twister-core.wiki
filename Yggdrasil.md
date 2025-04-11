@@ -16,7 +16,7 @@ If you are using `twister-core` from the [twisterarmy branch](https://github.com
 
 However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must first configure twister with the option `--enable-ipv6` (see `./configure --help` for details) and then rebuild `twisterd`.
 
-## Connect twister peers with Yggdrasil
+## Connect twister peers
 
 By launching `twisterd` without additional arguments, you will be able to connect to all network adapters, including the Yggdrasil one.
 
