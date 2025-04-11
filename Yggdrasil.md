@@ -68,6 +68,17 @@ To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag:
 ./twisterd -onlynet=IPv6
 ```
 
+## Firewall examples
+
+Some tips for tuning your iptables
+
+### Restrict 0200::/7 range
+
+``` bash
+ufw allow from 0200::/7 to any port 28333
+```
+* where `28333` is the port you want to allow for Yggdrasil peers only
+
 ## See also
 
 * [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network
