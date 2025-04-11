@@ -28,7 +28,7 @@ By launching `twisterd` without additional arguments, you will be able to connec
 
 If you don't see any connections from the `0200::/7` range yet, visit the [community website](https://twisterarmy.github.io/network#public-peers) and find any peer from the list. After that, copy its `[host]:port` into the `Force connection to peer` field on the web UI [Network page](http://127.0.0.1:28332/network.html).
 
-### Connect only to the specified peer
+### Connect to the specified peer only
 
 Run `twisterd` with `-connect=HOST:PORT` argument, where the `HOST:PORT` is the target host you want to connect to:
 
@@ -37,7 +37,16 @@ Run `twisterd` with `-connect=HOST:PORT` argument, where the `HOST:PORT` is the 
 ```
 
 > [!NOTE]
-> This option disables finding peers using DNS lookup (the `-dnsseed` argument will be ignored)
+> This option disables finding peers using DNS lookup (`-dnsseed` argument will be ignored)
+
+### Bind peer on Yggdrasil interface only
+
+By launching `twisterd` with the following example, your peer will listen for connections only on this address. Internet users will no longer be able to connect to your peer using the clearnet IPv4/IPv6!
+
+``` bash
+./twisterd -bind=[HOST]:PORT
+```
+* to get your current Yggdrasil `HOST`, run: `sudo yggdrasilctl getself`
 
 ## See also
 
