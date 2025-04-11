@@ -1,4 +1,4 @@
-At this moment, the `twister-core` software available in two options:
+At this moment, the `twister-core` source code available in two options:
 
 ## @miguelfreitas branch
 
