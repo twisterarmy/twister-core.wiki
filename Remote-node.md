@@ -63,7 +63,7 @@ After=network.target
 Type=simple
 User=twister
 Group=twister
-# this option is not really necessary
+# this option is not necessary
 WorkingDirectory=/home/twister
 # provide real path or additional arguments here if wanted
 ExecStart=/home/twister/twister-core/twisterd
