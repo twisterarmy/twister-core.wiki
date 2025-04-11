@@ -169,3 +169,21 @@ For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:
 
 > [!NOTE]
 > If the connection is configured with a self-signed certificate (as in the examples above), please ensure that your client application is configured to ignore any related warnings.
+
+## Final tips
+
+### Login remote host without password
+
+You can simply log in to the remote host account using your SSH key instead of the system user password.
+
+Run from the client host:
+
+``` bash
+ssh-copy-id twister@REMOTE_HOST_IP
+```
+* where `REMOTE_HOST_IP` is the host IP of your remote twister node
+* provide the `-p` argument if your host is configured to use a non-default SSH port (other than `22`)
+
+### Useful CLI tools
+
+Refer to the Administration page for a useful collection of CLI commands!
