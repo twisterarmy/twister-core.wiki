@@ -10,6 +10,7 @@ Yggdrasil can be useful in situations when you want to:
 * hide your real IP address from other (twister) peers;
 * bypass ISPs or global firewalls in censored areas;
 * build a custom route to the VPN, I2P or Tor proxy;
+* remote access to your home node over NAT;
 * create a permanent IPv6 address in the `0200::/7` range (based on the private key) to set up a remote peer or firewall for whitelisting;
 * run a public peer (accessible to other twister nodes connected to the Yggdrasil network) without needing a dedicated Internet IP address and port forwarding.
 
