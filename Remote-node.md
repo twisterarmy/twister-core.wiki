@@ -163,6 +163,9 @@ systemctl start twister
     * or use `http` if the TLS certificate is not in use
 2. Enter your `RPC_USER_NAME` and `RPC_PASSWORD` on the authorization dialog
 
+> [!NOTE]
+> If you can't authenticate to the Web UI with the correct credentials provided in the `twister.conf`, make sure that your _strong_ login or password in the URL request has special characters encoded (see [2.2. Reserved Characters](https://www.ietf.org/rfc/rfc2396.txt)).
+
 ### RPC API
 
 For the RPC API, use the same `RPC_USER_NAME` and `RPC_PASSWORD` for `SERVER_IP:28332` as you would when using the HTTP protocol; also, provide the actual scheme to connect.
