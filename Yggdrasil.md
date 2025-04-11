@@ -1,4 +1,4 @@
-[Yggdrasil](https://yggdrasil-network.github.io/) is a decentralized IPv6 overlay network that offers an additional layer of privacy for peer-to-peer connections.
+[Yggdrasil](https://yggdrasil-network.github.io/) is a decentralized IPv6 network that offers an additional layer of privacy for peer-to-peer connections.
 
 According to the original [README](https://github.com/yggdrasil-network/yggdrasil-go#introduction):
 
