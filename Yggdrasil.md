@@ -10,6 +10,18 @@ Like Tor, Yggdrasil can be useful in situations where you want to hide your real
 
 Unlike Tor, Yggdrasil is not designed for anonymization, but it can enhance your routing capabilities when combined with technologies like Tor and I2P.
 
+## How to use
+
+If you are using `twister-core` from the [twisterarmy branch](https://github.com/twisterarmy/twister-core), no additional steps are needed, as it already has the IPv6 enabled out of the box.
+
+However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must first configure twister with the option `--enable-ipv6` (see `./configure --help` for details) and then rebuild `twisterd`.
+
+## Connect twister peers with Yggdrasil
+
+By launching `twisterd` without additional arguments, you will be able to connect to all network adapters, including the Yggdrasil one.
+
+If you don't see any connections from the `0200::/7` range yet, visit the [community website](https://twisterarmy.github.io/network#public-peers) and find any peer from the list. After that, copy its `[host]:port` into the `Force connection to peer` field on the web UI [Network page](http://127.0.0.1:28332/network.html).
+
 ## See also
 
 * [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network
