@@ -22,7 +22,7 @@ According to the [announcement](http://twister.net.co/archives/617), on June 25,
 
 ## Requirements
 
-* CPU architectures: amd64, ARM
+* CPU architectures: amd64, armhf
 * RAM: 512 Mb
 * Disk: ~1Gb
   * build with dependencies: [529 Mb](https://github.com/twisterarmy/twister-core/issues/15#issuecomment-2781573423)
