@@ -23,8 +23,8 @@ According to the [announcement](http://twister.net.co/archives/617), on June 25,
 ## Requirements
 
 * CPU architectures: amd64, ARM
-* RAM: 1024 Mb
-* Disk:
+* RAM: 512 Mb
+* Disk: about 1Gb
   * build with dependencies: [529 Mb](https://github.com/twisterarmy/twister-core/issues/15#issuecomment-2781573423)
   * profile data: ~512 Mb in 2025 (depending on subscriptions)
 * Bandwidth: depends on the network activity, at this moment - about 2 Gb per month
