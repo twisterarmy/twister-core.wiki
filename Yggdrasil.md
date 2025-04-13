@@ -61,6 +61,28 @@ To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` 
 ```
 * `IPv4`|`IPv6`|`Tor` - see also `./twisterd --help`
 
+### Connect with proxy
+
+[yggstack](https://github.com/yggdrasil-network/yggstack) is a proxy server for Yggdrasil that allows you to use this network without installing the full node; it is especially useful in cases where you don't want to grant root access to Yggdrasil service, as it is required to operate the network configuration during its node startup.
+
+According to the [README](https://github.com/yggdrasil-network/yggstack#introduction):
+> Yggstack fills the gap by providing SOCKS5 proxy server and TCP port forwarder functionality similar to TOR router. It also can serve as a standalone network node to connect network segments.
+
+**How to use**
+
+First, run `yggstack` with the following arguments (replace the values with your own):
+
+``` bash
+./yggstack -useconffile path/to/yggdrasil.conf -socks 127.0.0.1:1080
+```
+Now start `twisterd` with at least the following arguments:
+
+``` bash
+./twisterd -proxy=127.0.0.1:1080 -socks=5 -onlynet=IPv6
+```
+* the `-socks=5` argument is not necessary, as version 5 should be the default (just make sure it is)
+* it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses only (see [#16](https://github.com/twisterarmy/twister-core/issues/16) for details)
+
 ### Bind on given address
 
 The `bind` argument may be useful in cases where you have more than one IPv4 or IPv6 interface, such as when using Yggdrasil alongside an Internet IPv6 connection, or when Yggdrasil is configured with a subnet mask (e.g., `[300:17a8:aabf:108f::33]`), and you want to use only that specific interface to launch `twisterd` and listen connections on it.
@@ -74,27 +96,6 @@ This is also relevant if you are running multiple `twisterd` nodes on the same h
 
 > [!NOTE]
 > The `bind` option does not decrease your connectivity level; see [onlynet](#connect-some-network-only) option for that purpose!
-
-### Connect with yggstack
-
-According to the [README](https://github.com/yggdrasil-network/yggstack#introduction):
-> Yggstack fills the gap by providing SOCKS5 proxy server and TCP port forwarder functionality similar to TOR router. It also can serve as a standalone network node to connect network segments.
-
-The `yggstack` is especially useful in cases where you don't want to run a full Yggdrasil node, which usually requires root access to operate the system's network configuration during Yggdrasil startup.
-
-First, run `yggstack` with the following arguments (replace the values with your own):
-
-``` bash
-./yggstack -useconffile path/to/yggdrasil.conf -socks 127.0.0.1:1080
-```
-
-Now start `twisterd` with at least the following arguments:
-
-``` bash
-./twisterd -proxy=127.0.0.1:1080 -socks=5 -onlynet=IPv6
-```
-* the `-socks=5` argument is not necessary, as version 5 should be the default (just make sure it is)
-* it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses only (see [#16](https://github.com/twisterarmy/twister-core/issues/16) for details)
 
 ## Firewall examples
 
