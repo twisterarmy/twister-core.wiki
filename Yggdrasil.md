@@ -54,12 +54,17 @@ Run `twisterd` with `-connect=[HOST]:PORT` argument, where the `HOST:PORT` is th
 
 ### Bind on given address
 
-By launching `twisterd` with the following example, your peer will listen for connections only on this address. Internet users will no longer be able to connect to your peer using the clearnet IPv4/IPv6!
+The `bind` argument may be useful in cases where you have more than one IPv4 or IPv6 interface, such as when using Yggdrasil alongside an Internet IPv6 connection, or when Yggdrasil is configured with a subnet mask (e.g., `[300:17a8:aabf:108f::33]`), and you want to use only that specific interface.
+
+This is particularly relevant if you are running multiple `twisterd` nodes on the same host with different binding (free) addresses on the same port, or if you want to define a static binding address for a specific `twisterd` RPC API configuration.
 
 ``` bash
 ./twisterd -bind=[HOST]:PORT
 ```
 * to get your current Yggdrasil `[HOST]`, run: `sudo yggdrasilctl getself`
+
+> [!NOTE]
+> The `bind` option does not decrease your connectivity level; see `onlynet` option for that purpose!
 
 ### Disable IPv4 connections
 
@@ -68,6 +73,7 @@ To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag:
 ``` bash
 ./twisterd -onlynet=IPv6
 ```
+* `IPv6`|`IPv6`|`Tor` - see also `twisterd --help`
 
 ## Firewall examples
 
