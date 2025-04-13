@@ -61,7 +61,7 @@ To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` 
 ```
 * `IPv4`|`IPv6`|`Tor` - see also `./twisterd --help`
 
-### Connect with proxy
+### Connect with yggstack
 
 [yggstack](https://github.com/yggdrasil-network/yggstack) is a proxy server for Yggdrasil that allows you to use this network without installing the full node. It is especially useful in cases where you don't want to grant root access to the Yggdrasil service, as such access is required to operate the network configuration during the startup of a new interface.
 
