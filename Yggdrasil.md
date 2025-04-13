@@ -102,6 +102,6 @@ The following list includes all known peers from that source. Since the Yggdrasi
 
 Some other Yggdrasil-based software you might want to try:
 
-* [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network
-* [yggmail](https://github.com/neilalexander/yggmail) - end-to-end encrypted email for the mesh networking age
+* [yggstack](https://github.com/yggdrasil-network/yggstack) - access Yggdrasil through SOCKS proxy without exposing your interface to the network;
+* [yggmail](https://github.com/neilalexander/yggmail) - end-to-end encrypted email for the mesh networking age;
 * [Alfis DNS](https://github.com/Revertron/Alfis/) - a peer-to-peer alternative to centralized DNS providers, with native Yggdrasil support, that is also useful for launching a free, independent DNS seeder for the twister network.
