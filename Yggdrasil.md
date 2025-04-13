@@ -98,7 +98,7 @@ The following list includes all known peers from that source. Since the Yggdrasi
 | [301:23b4:991a:634d::33]  | 28333     | 29333         | 2023    |
 | [301:5eb5:f061:678e::33]  | 28333     | 29333         | 2023    |
 
-## See also
+## Related software
 
 Some other Yggdrasil-based software you might want to try:
 
