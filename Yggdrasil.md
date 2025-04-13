@@ -66,9 +66,9 @@ This is also relevant if you are running multiple `twisterd` nodes on the same h
 > [!NOTE]
 > The `bind` option does not decrease your connectivity level; see `onlynet` option for that purpose!
 
-### Disable IPv4 connections
+### Connect some network only
 
-To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag:
+To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` flag:
 
 ``` bash
 ./twisterd -onlynet=IPv6
