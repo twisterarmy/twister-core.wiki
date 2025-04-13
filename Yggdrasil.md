@@ -75,7 +75,7 @@ First, run `yggstack` with the following arguments (replace the values with your
 ``` bash
 ./yggstack -useconffile path/to/yggdrasil.conf -socks 127.0.0.1:1080
 ```
-Now start `twisterd` with at least the following arguments:
+Now start `twisterd` with at least the following setup:
 
 ``` bash
 ./twisterd -proxy=127.0.0.1:1080 -socks=5 -onlynet=IPv6
