@@ -73,7 +73,7 @@ To ignore the unused IPv4 interface, use the `-onlynet=IPv6` flag:
 ``` bash
 ./twisterd -onlynet=IPv6
 ```
-* `IPv6`|`IPv6`|`Tor` - see also `twisterd --help`
+* `IPv4`|`IPv6`|`Tor` - see also `./twisterd --help`
 
 ## Firewall examples
 
