@@ -54,6 +54,8 @@ Run `twisterd` with `-connect=[HOST]:PORT` argument, where the `HOST:PORT` is th
 
 ### Connect some network only
 
+By default, `twisterd` accepts connections from all available network interfaces. This option can be helpful in situations where you are using some proxy that does not support certain address families, such as how [yggstack](#yggstack) does not support IPv4.
+
 To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` flag:
 
 ``` bash
@@ -83,7 +85,7 @@ Now start `twisterd` with at least the following setup:
 ./twisterd -proxy=127.0.0.1:1080 -socks=5 -onlynet=IPv6
 ```
 * the `-socks=5` argument is not necessary, as version `5` should be the default (just make sure it is)
-* it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses, while `twisterd` expects all networks by default (see [#16](https://github.com/twisterarmy/twister-core/issues/16) for details)
+* it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses, while `twisterd` expects all networks by default (see [#16](https://github.com/twisterarmy/twister-core/issues/16) and [onlynet argument usage](#connect-specified-peer-only) for details)
 
 ### Bind on given address
 
