@@ -45,7 +45,7 @@ sudo dnf install git autoconf automake libtool make\
         - enter `user` and `pwd` in the authorization dialog
     - create your account!
 
-### Upgrade from the repository
+### Upgrade from repository
 
 Steps to upgrade your `twister-core` and `twister-html` from the repository:
 
