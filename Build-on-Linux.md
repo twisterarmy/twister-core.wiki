@@ -54,7 +54,7 @@ Steps to upgrade your existing `twister-core` and `twister-html` from the reposi
 2. `cd twister-core` - navigate `twister-core` sources directory (which contains old `twisterd` binary)
 3. `git pull` - grab latest updates
 4. `make` - build new version
-5. `cd ~/.twister/html` - navigate `twister-html` sources directory
+5. `cd ~/.twister/html` - navigate `twister-html` installation directory
 6. `git pull` - grab latest `twister-html` changes
 8. start `twister-core` process
     - `sudo systemctl start twister-service-name` - if you're using `systemd` service
