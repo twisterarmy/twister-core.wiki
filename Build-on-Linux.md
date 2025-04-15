@@ -49,7 +49,7 @@ sudo dnf install git autoconf automake libtool make\
 
 Steps to upgrade your existing `twister-core` and `twister-html` from the repository sources:
 
-1. stop existing `twister-core` process (if active)
+1. stop running `twisterd` process (if active, run `pgrep twisterd` to find)
     - `sudo systemctl stop twister-service-name` - if you're using `systemd` service
 2. `cd twister-core` - navigate `twister-core` sources directory (which contains old `twisterd` binary)
 3. `git pull` - grab latest changes
