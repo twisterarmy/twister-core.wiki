@@ -28,9 +28,9 @@ UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxx /mnt/sda1     ext4  defaults,noatime,rw,use
 ```
 * save and exit
 
-10. `mv /home/twister/.twister /mnt/sda1/.twister`
-11. `chown twister:twister /mnt/sda1/.twister`
-12. `./twisterd -datadir=/mnt/sda1/.twister`
+10. `mv /home/twister/.twister /mnt/sda1/.twister` - move or copy (with `cp -r`) from `root` as mounded by this user
+11. `chown -R twister:twister /mnt/sda1/.twister` - since you have copied files as the `root` user, make sure the `twister` user has permission to access this directory when launching `twisterd` (either manually or with `systemd` service)
+12. `./twisterd -datadir=/mnt/sda1/.twister` - now run `twisterd` from your user
 
 ### Free additional space
 
