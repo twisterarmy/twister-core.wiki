@@ -28,8 +28,9 @@ UUID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxx /mnt/sda1     ext4  defaults,noatime,rw,use
 ```
 * save and exit
 
-10. `mv ~/.twister /mnt/sda1/.twister`
-11. `./twisterd -datadir=/mnt/sda1/.twister`
+10. `mv /home/twister/.twister /mnt/sda1/.twister`
+11. `chown twister:twister /mnt/sda1/.twister`
+12. `./twisterd -datadir=/mnt/sda1/.twister`
 
 ### Free additional space
 
