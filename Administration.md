@@ -9,7 +9,7 @@ If you are using a single-board device to run `twisterd` with default startup op
 #### External drive
 
 > [!CAUTION]
-> The following steps require partial root access; an incorrect drive path identification may cause partition damage, data loss, and make your system unbootable!
+> Following example requires partial root access; an incorrect drive path identification may cause partition damage, data loss, and make your system unbootable!
 
 1. connect your drive then run `parted -l` or `fdisk -l` to find its location (e.g. `/dev/sda` or `/dev/mmcblk0`)
 2. navigate to the partition manager for this device using the command `parted /dev/sda`
