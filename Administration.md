@@ -22,7 +22,7 @@ If you are using a single-board device to run `twisterd` with default startup op
 9. `nano /etc/fstab` - persist on startup
 
 > [!WARNING]
-> Before making the following changes, keep in mind that modifying `/etc/fstab` may cause the system to not boot properly if the external drive is detached!
+> Before making the following changes, keep in mind that modifying `/etc/fstab` may cause the system to not boot properly if some related external drive is detached!
 
 ```
 # <file system>                      <mount point> <type> <options>                    <dump> <pass>
