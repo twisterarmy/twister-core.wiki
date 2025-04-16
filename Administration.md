@@ -8,7 +8,7 @@ If you are using a single-board device to run `twisterd` with default startup op
 
 #### External drive
 
-1. connect your drive then run `parted -l` or `fdisk -l` to find its location (e.g. `/dev/sda`)
+1. connect your drive then run `parted -l` or `fdisk -l` to find its location (e.g. `/dev/sda` or `/dev/mmcblk0`)
 2. navigate to the partition manager for this device using the command `parted /dev/sda`
 3. `mklabel gpt` - set partition format
 4. `mkpart logical ext4 0% 100%` - to use all available space
