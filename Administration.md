@@ -8,13 +8,16 @@ If you are using a single-board device to run `twisterd` with default startup op
 
 #### External drive
 
+> [!CAUTION]
+> The following steps require partial root access; an incorrect drive path identification may cause partition damage, data loss, and make your system unbootable!
+
 1. connect your drive then run `parted -l` or `fdisk -l` to find its location (e.g. `/dev/sda` or `/dev/mmcblk0`)
 2. navigate to the partition manager for this device using the command `parted /dev/sda`
 3. `mklabel gpt` - set partition format
 4. `mkpart logical ext4 0% 100%` - to use all available space
 5. `print free` check if everything fine here
 6. `quit` - save and exit 
-7. `mkfs -t ext4 /dev/sda1` - format partition created
+7. `mkfs -t ext4 /dev/sda1` - format partition created (replace `/dev/sda1` with your value)
 8. `lsblk -o PATH,SIZE,RO,TYPE,MOUNTPOINT,UUID,MODEL` - get partition `UUID`
 9. `nano /etc/fstab` - persist on startup
 
