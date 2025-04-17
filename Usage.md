@@ -88,7 +88,7 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 
 ### CLI tool
 
-Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` tool, `twisterd` provides command interaction through its built-in interface:
+Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` tool, `twisterd` offers command line interaction through its built-in interface:
 
 first, run the `twisterd` daemon:
 
