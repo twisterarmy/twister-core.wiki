@@ -42,8 +42,9 @@ If you want to build a specific version of `libdb` from source, use the followin
     * optionally, you may skip the `--prefix=` argument, when installing the `libdb` into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
     * if you see `WARNING: NO SHARED LATCH IMPLEMENTATION FOUND FOR THIS PLATFORM` - as a temporary solution, append `CFLAGS=-Wno-error=implicit-function-declaration` to the `configure` command above
 6. `make` - build (optionally provide `-j` argument if you want to specify the number of CPU threads)
+7. `make install` - install the build to the `--prefix=` destination (`/path/to/libdb-build`)
 
-When the `libdb` build is complete, configure the `twister-core` using `--with-libdb=/path/to/libdb-build` argument, for example:
+When our `libdb` version is ready to use, configure the `twister-core` using `--with-libdb=/path/to/libdb-build` argument, for example:
 
 ``` bash
 cd twister-core
