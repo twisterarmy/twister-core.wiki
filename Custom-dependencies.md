@@ -1,4 +1,4 @@
-## libboost
+## Boost
 
 If the `twisterd` build fails because your operating system has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API for some reason, follow these steps to build a custom version from source:
 
