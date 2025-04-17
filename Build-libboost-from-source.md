@@ -6,9 +6,9 @@ If the `twisterd` build fails because your operating system has a newer version 
 ## Fedora / Debian / Ubuntu
 
 1. `wget https://archives.boost.io/release/1.83.0/source/boost_1_83_0.tar.gz` - get specified version (replace `1_83_0` with your value)
-    * compare hash `sha256sum boost_1_83_0.tar.gz` is `c0685b68dd44cc46574cce86c4e17c0f611b15e195be9848dfd0769a0a207628`
-2. `tar -xzf boost_1_83_0.tar.gz` - unarchive
+    * compare the output of `sha256sum boost_1_83_0.tar.gz` which should be `c0685b68dd44cc46574cce86c4e17c0f611b15e195be9848dfd0769a0a207628`
+2. `tar -xzf boost_1_83_0.tar.gz` - unarchive the sources
 3. `cd boost_1_83_0` - navigate the build directory
-4. `./bootstrap.sh --prefix=/path/to/install` - replace `/path/to/install` with your value
+4. `./bootstrap.sh --prefix=/path/to/install` - replace `/path/to/install` with your value (where you want to intall this boost version)
     * optionally, you may skip the `--prefix=` argument, when installing the boost globally, but it is not recommended as may overwrite your existing system version installed by package manager!
-5. `./b2 install` - build (optionally provide `-j` argument if you want to specify the number of CPU threads)
+5. `./b2 install` - build and install to the `--prefix=` destination (optionally provide `-j` argument if you want to specify the number of CPU threads)
