@@ -1,6 +1,6 @@
 ## Boost C++
 
-If the `twisterd` build fails because your operating system has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API, follow these steps to build a custom (legacy) version from source:
+If the `twisterd` build fails because your system repository has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API, follow these steps to build a custom (legacy) version from source:
 
 > [!NOTE]
 > * latest tested `boost` version is `1.83.0`
