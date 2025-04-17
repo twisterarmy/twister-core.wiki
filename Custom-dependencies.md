@@ -40,7 +40,7 @@ If you want to build a specific version of `libdb` from source, consider followi
 4. `cd build_unix` - navigate to this directory if you are building on Linux
 5. `../dist/configure --prefix=/path/to/libdb-build --enable-cxx` - replace `/path/to/libdb-build` with your value
     * optionally, you may skip the `--prefix=` argument, when installing the `libdb` into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
-    * if you see `WARNING: NO SHARED LATCH IMPLEMENTATION FOUND FOR THIS PLATFORM` - as the temporary solution, append `-Wno-error=implicit-function-declaration` to the `./configure` command above
+    * if you see `WARNING: NO SHARED LATCH IMPLEMENTATION FOUND FOR THIS PLATFORM` - as the temporary solution, append `-Wno-error=implicit-function-declaration` to the `configure` command above
 6. `make` - build (optionally provide `-j` argument if you want to specify the number of CPU threads)
 
 When the `libdb` build is complete, configure the `twister-core` using `--with-libdb=/path/to/libdb-build` argument, for example:
