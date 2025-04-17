@@ -13,7 +13,7 @@ If the `twisterd` build fails because your operating system has a newer version 
     * optionally, you may skip the `--prefix=` argument, when installing the boost into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
 5. `./b2 install` - build and install to the `--prefix=` destination (optionally provide `-j` argument if you want to specify the number of CPU threads)
 
-When the boost build is complete, configure the `twister-core` using `--with-boost=/path/to/boost-build` argument, for example:
+When the `boost` build is complete, configure the `twister-core` using `--with-boost=/path/to/boost-build` argument, for example:
 
 ``` bash
 cd twister-core
