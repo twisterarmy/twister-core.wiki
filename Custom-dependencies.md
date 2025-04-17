@@ -1,3 +1,9 @@
+## Berkley DB
+
+The `twister-core` should work with recent [Berkeley DB](https://www.oracle.com/database/technologies/related/berkeleydb.html) (also known as `bdb`, `libdb`) versions, at least on Fedora 41, which provides version `5.3.28` from its repository.
+
+If you want to build `libdb` from source for some reason, consider following steps below.
+
 ## Boost C++
 
 If the `twisterd` build fails because your system repository has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API, follow these steps to build a custom (legacy) version from source:
