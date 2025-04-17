@@ -29,7 +29,7 @@ cd twister-core
 
 The current version of `twister-core` should be compatible with recent system versions of [Berkeley DB](https://www.oracle.com/database/technologies/related/berkeleydb.html) (also known as `bdb`, `libdb`), at least on Fedora 41, which provides version `5.3.28` from its repository.
 
-If you want to build a specific version of `libdb` from source, consider following the steps below:
+If you want to build a specific version of `libdb` from source, use the following steps:
 
 1. `wget https://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz` - get legacy version (or replace `4.8.30.NC` with your value)
     * compare the output of `sha256sum db-4.8.30.NC.tar.gz` which should be `12edc0df75bf9abd7f82f821795bcee50f42cb2e5f76a6a281b85732798364ef`
