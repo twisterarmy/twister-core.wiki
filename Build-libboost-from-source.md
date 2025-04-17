@@ -1,4 +1,4 @@
-If the `twisterd` build fails because your operating system has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API, follow these steps to build a custom version from source:
+If the `twisterd` build fails because your operating system has a newer version of [libboost](https://www.boost.org/) that is incompatible with the current `twister-core` API for some reason, follow these steps to build a custom version from source:
 
 > [!NOTE]
 > Recently tested `libboost` version: `1.83.0`
@@ -9,6 +9,17 @@ If the `twisterd` build fails because your operating system has a newer version 
     * compare the output of `sha256sum boost_1_83_0.tar.gz` which should be `c0685b68dd44cc46574cce86c4e17c0f611b15e195be9848dfd0769a0a207628`
 2. `tar -xzf boost_1_83_0.tar.gz` - unarchive the sources
 3. `cd boost_1_83_0` - navigate the build directory
-4. `./bootstrap.sh --prefix=/path/to/install` - replace `/path/to/install` with your value
+4. `./bootstrap.sh --prefix=/path/to/boost-build` - replace `/path/to/boost-build` with your value
     * optionally, you may skip the `--prefix=` argument, when installing the boost into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
 5. `./b2 install` - build and install to the `--prefix=` destination (optionally provide `-j` argument if you want to specify the number of CPU threads)
+
+When the boost build is complete, configure the `twister-core` using `--with-boost=/path/to/boost-build` argument, for example:
+
+``` bash
+cd twister-core
+./configure --with-boost=/path/to/boost-build
+```
+* then build `twisterd` with `make`
+
+> [!IMPORTANT]
+> Make sure that the `/path/to/boost-build` directory exists when launching your `twisterd`!
