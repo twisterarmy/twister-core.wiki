@@ -9,9 +9,8 @@ To launch, run following command:
 ``` bash
 ./twister
 ```
-* see [CLI arguments](#cli-arguments) for available startup options
 
-## CLI arguments
+### Launch options
 
 If you want to run `twisterd` using a proxy or bind the connection to a specified network interface, consider using the following options:
 
@@ -83,4 +82,22 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 -rpcsslcertificatechainfile=file.cert  Server certificate file (default: server.cert)
 -rpcsslprivatekeyfile=file.pem         Server private key (default: server.pem)
 -rpcsslciphers=ciphers                 Acceptable ciphers (default: TLSv1+HIGH:!SSLv2:!aNULL:!eNULL:!AH:!3DES:@STRENGTH)
+```
+
+## JSON-RPC API
+
+### CLI tool
+
+Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` binary, `twisterd` provides CLI interaction through itself:
+
+first, run the `twisterd` daemon:
+
+``` bash
+./twisterd
+```
+
+then request any command from the JSON-RPC API list to print the output:
+
+``` bash
+./twisterd getbestblockhash
 ```
