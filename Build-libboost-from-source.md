@@ -10,5 +10,5 @@ If the `twisterd` build fails because your operating system has a newer version 
 2. `tar -xzf boost_1_83_0.tar.gz` - unarchive the sources
 3. `cd boost_1_83_0` - navigate the build directory
 4. `./bootstrap.sh --prefix=/path/to/install` - replace `/path/to/install` with your value
-    * optionally, you may skip the `--prefix=` argument, when installing the boost globally, but it is not recommended as may overwrite your existing system version installed by package manager!
+    * optionally, you may skip the `--prefix=` argument, when installing the boost into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
 5. `./b2 install` - build and install to the `--prefix=` destination (optionally provide `-j` argument if you want to specify the number of CPU threads)
