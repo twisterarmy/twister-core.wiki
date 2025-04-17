@@ -5,7 +5,7 @@ If the `twisterd` build fails because your operating system has a newer version 
 > [!NOTE]
 > Recently tested `libboost` version: `1.83.0`
 
-## Fedora / Debian / Ubuntu
+### Fedora / Debian / Ubuntu
 
 1. `wget https://archives.boost.io/release/1.83.0/source/boost_1_83_0.tar.gz` - get specified version (replace `1_83_0` with your value)
     * compare the output of `sha256sum boost_1_83_0.tar.gz` which should be `c0685b68dd44cc46574cce86c4e17c0f611b15e195be9848dfd0769a0a207628`
