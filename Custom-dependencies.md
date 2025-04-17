@@ -11,15 +11,15 @@ If you want to build a specific version of `libdb` from source, consider followi
     * `wget https://gist.githubusercontent.com/LnL7/5153b251fd525fe15de69b67e63a6075/raw/7778e9364679093a32dec2908656738e16b6bdcb/clang.patch` - download this patch when building with clang and c++11 ([details](https://community.oracle.com/thread/3952592))
     * `patch -p2 < clang.patch` - apply
 4. `cd build_unix` - navigate this directory if you are building in UNIX
-5. `../dist/configure --prefix=/path/to/libdb --enable-cxx` - replace `/path/to/libdb` with your value
+5. `../dist/configure --prefix=/path/to/libdb --enable-cxx` - replace `/path/to/libdb-build` with your value
     * optionally, you may skip the `--prefix=` argument, when installing the `libdb` into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
 6. `make` - build (optionally provide `-j` argument if you want to specify the number of CPU threads)
 
-When the `libdb` build is complete, configure the `twister-core` using `--with-boost=/path/to/boost-build` argument, for example:
+When the `libdb` build is complete, configure the `twister-core` using `--with-libdb=/path/to/libdb-build` argument, for example:
 
 ``` bash
 cd twister-core
-./configure --with-libdb=/path/to/boost-build
+./configure --with-libdb=/path/to/libdb-build
 ```
 * then build `twisterd` with `make`
 
