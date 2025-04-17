@@ -1,13 +1,30 @@
 ## Berkley DB
 
-The `twister-core` should work with recent [Berkeley DB](https://www.oracle.com/database/technologies/related/berkeleydb.html) (also known as `bdb`, `libdb`) versions, at least on Fedora 41, which provides version `5.3.28` from its repository.
+The current version of `twister-core` should be compatible with recent system versions of [Berkeley DB](https://www.oracle.com/database/technologies/related/berkeleydb.html) (also known as `bdb`, `libdb`), at least on Fedora 41, which provides version `5.3.28` from its repository.
 
-If you want to build `libdb` from source for some reason, consider following steps below.
+If you want to build a specific version of `libdb` from source, consider following the steps below:
 
 1. `wget https://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz` - get legacy version (or replace `4.8.30.NC` with your value)
     * compare the output of `sha256sum db-4.8.30.NC.tar.gz` which should be `12edc0df75bf9abd7f82f821795bcee50f42cb2e5f76a6a281b85732798364ef`
 2. `tar -xzf db-4.8.30.NC.tar.gz` - unarchive the sources
 3. `cd db-4.8.30.NC` - navigate the sources directory
+    * `wget https://gist.githubusercontent.com/LnL7/5153b251fd525fe15de69b67e63a6075/raw/7778e9364679093a32dec2908656738e16b6bdcb/clang.patch` - download this patch when building with clang and c++11 ([details](https://community.oracle.com/thread/3952592))
+    * `patch -p2 < clang.patch` - apply
+4. `cd build_unix` - navigate this directory if you are building in UNIX
+5. `../dist/configure --prefix=/path/to/libdb --enable-cxx` - replace `/path/to/libdb` with your value
+    * optionally, you may skip the `--prefix=` argument, when installing the `libdb` into default location, but it is not recommended as may overwrite your existing system version installed by package manager!
+6. `make` - build (optionally provide `-j` argument if you want to specify the number of CPU threads)
+
+When the `libdb` build is complete, configure the `twister-core` using `--with-boost=/path/to/boost-build` argument, for example:
+
+``` bash
+cd twister-core
+./configure --with-libdb=/path/to/boost-build
+```
+* then build `twisterd` with `make`
+
+> [!IMPORTANT]
+> Make sure that the `/path/to/boost-build` directory exists when launching your `twisterd`!
 
 ## Boost C++
 
