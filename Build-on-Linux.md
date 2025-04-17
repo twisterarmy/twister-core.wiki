@@ -12,7 +12,7 @@
 **System dependencies**
 
 > [!TIP]
-> Refer to the **Custom dependencies** page if you encounter any issues with the libraries from the system repository!
+> Refer to the **Custom dependencies** page if you encounter any issues with existing libraries from the system repository or if you want to build a specific library version from source!
 
 Debian / Ubuntu
 ``` bash
