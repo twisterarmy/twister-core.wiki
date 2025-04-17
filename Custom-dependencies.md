@@ -24,7 +24,7 @@ cd twister-core
 * then build `twisterd` with `make`
 
 > [!IMPORTANT]
-> Make sure that the `/path/to/boost-build` directory exists when launching your `twisterd`!
+> Make sure that the `/path/to/libdb-build` directory exists when launching your `twisterd`!
 
 ## Boost C++
 
