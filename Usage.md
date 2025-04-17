@@ -7,7 +7,7 @@ If you want to run it from a separate user, just create the user with `useradd -
 To launch, run following command:
 
 ``` bash
-./twister
+./twisterd
 ```
 
 ### Startup options
