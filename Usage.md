@@ -93,7 +93,7 @@ If you have installed `twister-core` using the instructions from this book, you 
 After the first launch, take a look at following pages:
 
 * [Network](http://127.0.0.1:28332/network.html) - where you can check your connection details, setup the miner with a promotional message, etc.
-* [Options](http://127.0.0.1:28332/options.html) - customize the appearance: theme, information blocks, translation API, feed updates, massages size limit, and more
+* [Options](http://127.0.0.1:28332/options.html) - customize the appearance: theme, information blocks, translation API, feed updates, massages size limit, WebTorrent feature (for attachments and link shortening) and more
 * Also, refer to the main menu (located in the top right corner, depending on the theme) to further customize your account description, links, and avatar and find links to the community resources
 
 ## GUI
