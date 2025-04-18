@@ -86,7 +86,7 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 
 ## JSON-RPC API
 
-### CLI tool
+### CLI
 
 Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` tool, `twisterd` offers command line interaction through its built-in interface:
 
@@ -101,3 +101,8 @@ then request any command from the JSON-RPC API list to print the output:
 ``` bash
 ./twisterd getbestblockhash
 ```
+
+### Libraries
+
+* [twister-php](https://github.com/twisterarmy/twister-php) (PHP) - [Composer](https://packagist.org/packages/twisterarmy/twister) library for twister RPC-JSON API 
+* [twistercore-rpc](https://github.com/twisterarmy/rust-twistercore-rpc) (Rust) - Client library / [crate](https://crates.io/crates/twistercore-rpc) with partially covered methods for `twister-core`, based on original [Bitcoin Core JSON-RPC API](https://github.com/rust-bitcoin/rust-bitcoincore-rpc)
