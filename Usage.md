@@ -96,6 +96,13 @@ After the first launch, take a look at following pages:
 * [Options](http://127.0.0.1:28332/options.html) - customize the appearance: theme, information blocks, translation API, feed updates, notification alerts and sounds, massages size limit, WebTorrent feature (for attachments and link shortening) and more
 * Also, refer to the main menu (located in the top right corner, depending on the theme) to further customize your account description, links, avatar and find links to the community resources
 
+> [!TIP]
+> Please, keep in mind:
+> * the local cache is stored in the browser's local storage
+> * public data is distributed with other peers through the BitTorrent/DHT swarm, so new publications, profile changes, or direct messaging may take some time, and depend on the current [network status](https://twisterarmy.github.io/network)
+> * permanent data storage (such as user accounts) requires a new block to be mined by other peers or by you
+> * pay attention to what you are publishing; you cannot delete or change your published data later, as it is stored on different P2P nodes!
+
 ## GUI
 
 At this moment, there is no known graphical interface available yet, but there is some work in progress, and you can join the development:
