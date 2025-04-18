@@ -90,6 +90,12 @@ Web user interface is the original way to interact with the twister P2P network.
 
 If you have installed `twister-core` using the instructions from this book, you already have [twister-html](https://github.com/twisterarmy/twister-html) client included in your installation. Simply open [http://127.0.0.1:28332](http://127.0.0.1:28332) in your browser after [launching twisterd](#launch)
 
+After the first launch, take a look at following pages:
+
+* [Network](http://127.0.0.1:28332/network.html) - where you can check your connection details, setup the miner with a promotional message, etc.
+* [Options](http://127.0.0.1:28332/options.html) - customize the appearance: theme, information blocks, translation API, feed updates, massages size limit, and more
+* Also, refer to the main menu (located in the top right corner, depending on the theme) to further customize your account description, links, and avatar and find links to the community resources
+
 ## GUI
 
 At this moment, there is no known graphical interface available yet, but there is some work in progress, and you can join the development:
