@@ -100,7 +100,7 @@ After the first launch, take a look at following pages:
 
 At this moment, there is no known graphical interface available yet, but there is some work in progress, and you can join the development:
 
-* [twister-control-center](https://github.com/twisterarmy/twister-control-center) - GTK4 client written in Rust to operate a local or remote twister node through the JSON-RPC API
+* [twister-control-center](https://github.com/twisterarmy/twister-control-center) - GTK4 client written in Rust to operate a local or remote `twisterd`
 
 ## JSON-RPC API
 
