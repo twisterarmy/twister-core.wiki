@@ -104,5 +104,5 @@ then request any command from the JSON-RPC API list to print the output:
 
 ### Libraries
 
-* [twister-php](https://github.com/twisterarmy/twister-php) (PHP) - [Composer](https://packagist.org/packages/twisterarmy/twister) library for twister RPC-JSON API 
-* [twistercore-rpc](https://github.com/twisterarmy/rust-twistercore-rpc) (Rust) - Client library / [crate](https://crates.io/crates/twistercore-rpc) with partially covered methods for `twister-core`, based on original [Bitcoin Core JSON-RPC API](https://github.com/rust-bitcoin/rust-bitcoincore-rpc)
+* [twister-php](https://github.com/twisterarmy/twister-php) (PHP) - [Composer](https://packagist.org/packages/twisterarmy/twister) library for twister RPC-JSON API to build interactive web-applications
+* [twistercore-rpc](https://github.com/twisterarmy/rust-twistercore-rpc) (Rust) - Client library / [crate](https://crates.io/crates/twistercore-rpc) with partially covered methods for `twister-core`, based on the original [Bitcoin Core JSON-RPC API](https://github.com/rust-bitcoin/rust-bitcoincore-rpc)
