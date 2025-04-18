@@ -133,6 +133,9 @@ then, from another thread, request any command from the JSON-RPC API list to pri
 
 ### Commands
 
+> [!CAUTION]
+> Some commands below may output sensitive personal data, such as the private key for your account. Please exercise caution when creating an issue report that includes any debug information or when someone requests any data from this asset!
+
 To get a list of all supported commands, run `twisterd` with the `help` argument:
 
 ``` bash
