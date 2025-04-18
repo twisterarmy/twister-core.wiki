@@ -84,6 +84,16 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 -rpcsslciphers=ciphers                 Acceptable ciphers (default: TLSv1+HIGH:!SSLv2:!aNULL:!eNULL:!AH:!3DES:@STRENGTH)
 ```
 
+## Web UI
+
+If you have installed `twister-core` using the instructions from this wiki, you already have [twister-html](https://github.com/twisterarmy/twister-html) included in your installation. Simply open [http://127.0.0.1:28332](http://127.0.0.1:28332) in your browser after [launching twisterd](#launch)
+
+## GUI
+
+At this moment, there is no known graphical interface available yet, but there is some work in progress, and you can join the development:
+
+* [twister-control-center](https://github.com/twisterarmy/twister-control-center) - GTK4 client written in Rust to operate a local or remote twister node through the JSON-RPC API
+
 ## JSON-RPC API
 
 ### CLI
