@@ -96,7 +96,7 @@ first, run the `twisterd` daemon:
 ./twisterd
 ```
 
-then request any command from the JSON-RPC API list to print the output:
+then, from another thread, request any command from the JSON-RPC API list to print the output:
 
 ``` bash
 ./twisterd getbestblockhash
