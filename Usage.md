@@ -102,6 +102,102 @@ then, from another thread, request any command from the JSON-RPC API list to pri
 ./twisterd getbestblockhash
 ```
 
+### Commands
+
+To get a list of all supported commands, run `twisterd` with the `help` argument:
+
+``` bash
+./twisterd help
+```
+
+``` bash
+adddnsseed <seeder>
+addnode <node> <add|remove|onetry>
+backupwallet <destination>
+creategroup <description> [<groupprivkey>]
+createrawtransaction <username> <pubKey> [signedByOldKey]
+createwalletuser <username> [replacekey]
+decoderawtransaction <hex string>
+decodeshorturl <twist:xxx> [timeout_sec=90]
+dhtget <username> <resource> <s(ingle)/m(ulti)> [timeout_ms] [timeout_multi_ms] [min_multi]
+dhtput <username> <resource> <s(ingle)/m(ulti)> <value> <sig_user> <seq>
+dhtputraw <hexdata>
+dumpprivkey <username>
+dumppubkey <username>
+dumpwallet <filename>
+encryptwallet <passphrase>
+follow <username> [follow_username1,follow_username2,...]
+getaddednodeinfo <dns> [node]
+getbestblockhash
+getblock <hash> [verbose=true]
+getblockcount
+getblockhash <index>
+getblocktemplate [params]
+getconnectioncount
+getdifficulty
+getdirectmsgs <localuser> <count_per_user> '[{"username":username,"max_id":max_id,"since_id":since_id},...]'
+getfavs <localuser> <count> '{"max_id":max_id,"since_id":since_id}'
+getfollowing <username>
+getgenerate
+getgroupinfo <groupalias>
+gethashespersec
+getinfo
+getlasthave <username> | <groupname> [user1,user2...]
+getlastsoftcheckpoint
+getmentions <localuser> <count> '{"max_id":max_id,"since_id":since_id}'
+getmininginfo
+getnumpieces <username>
+getpeerinfo
+getpieceavailability <username> <k>
+getpiecemaxseen <username> <k>
+getposts <count> '[{"username":username,"max_id":max_id,"since_id":since_id},...]' [allowed_flags=~2] [required_flags=0]
+getpreferredspamlang
+getrawmempool
+getrawtransaction <username> [verbose=0]
+getspammsg
+getspamposts <count> [max_id] [since_id]
+gettransaction <txid>
+gettrendinghashtags <count>
+getwork [data]
+help [command]
+importprivkey <bitcoinprivkey> <username> [rescan=true] [allow_new_user=false]
+importwallet <filename>
+leavegroup <username> <groupalias>
+listgroups [username] [list_only_ignored=false]
+listsinceblock [blockhash] [target-confirmations]
+listtransactions [account] [count=10] [from=0]
+listusernamespartial <username_starts_with> <count> [exact_match=false]
+listwalletusers
+newdirectmsg <from> <k> <to> <msg> [copy_self=false]
+newfavmsg <username> <k> <fav_v_object> [private=false] [comment=''] 
+newgroupdescription <username> <k> <groupalias> <description>
+newgroupinvite <username> <k> <groupalias> '[<newmember>,...]'
+newpostcustom <username> <k> '{"field1":value,"field2":value,...}'
+newpostmsg <username> <k> <msg> [reply_n] [reply_k]
+newpostraw <username> <k> <hexdata>
+newrtmsg <username> <k> <rt_v_object> [comment]
+newshorturl <username> <k> <url> [mimetype]
+peekpost <username> <k> [field='*'] [timeout_sec=90]
+recheckusertorrent <username>
+rescandirectmsgs <username>
+search <scope> <text> <count> ['{"username":username,"mode":"exact"|"all"|"any","case":"sensitive"|"insensitive","agemin":agemin,"agemax":agemax}']
+sendnewusertransaction <username>
+sendrawtransaction <hex string>
+setgenerate <generate> [genproclimit]
+setpreferredspamlang <langcode>
+setspammsg <username> <msg> [add|remove|replace]
+signmessage <username> <message>
+stop
+submitblock <hex data> [optional-params-obj]
+testvector <username>
+torrentstatus <username>
+uidtousername <uid>
+unfollow <username> [unfollow_username1,unfollow_username2,...]
+usernametouid <username> [last=true]
+verifychain [check level] [num blocks]
+verifymessage <username> <signature> <message>
+```
+
 ### Libraries
 
 Use following list of the known JSON-RPC API libraries for twister P2P to create your own application or to obtain implementation examples in different programming languages:
