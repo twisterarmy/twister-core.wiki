@@ -97,14 +97,15 @@ After the first launch, take a look at following pages:
 * Also, refer to the main menu (located in the top right corner, depending on the theme) to further customize your account description, links, avatar and find links to the community resources
 
 > [!TIP]
-> Please, keep in mind:
-> * the local cache is stored in the browser's local storage
-> * public data is distributed with other peers through the BitTorrent/DHT swarm, so new publications, profile changes, or direct messaging may take some time, and depend on the current [network status](https://twisterarmy.github.io/network)
-> * permanent data storage (such as user accounts) requires a new block to be mined by other peers or by you
-> * if you have joined the twister network for the first time and encounter any [connection issues](https://github.com/twisterarmy/twister-html/issues/44) while publishing your initial message, please stay online and try to send your message again later!
+> Before you start using the Web UI, please keep the following in mind:
+> * The local cache is stored in the browser's local storage
+> * Public data is distributed with other peers through the BitTorrent/DHT swarm, so new publications, profile changes, or direct messaging may take some time, and depend on the current [network status](https://twisterarmy.github.io/network)
+> * Permanent data storage (such as user accounts) requires a new block to be mined by other peers or by you
+> * If you have joined the twister network for the first time and encounter any [connection issues](https://github.com/twisterarmy/twister-html/issues/44) while publishing your initial message, please stay online and try to send your message again later!
 
 > [!IMPORTANT]
-> Pay attention to what you are publishing; you cannot delete or change your published data later, as it is stored on different P2P nodes!
+> Pay attention to what you are publishing!\
+> You cannot delete or change your published data later, as it is **permanently** stored on different P2P nodes!
 
 ## GUI
 
