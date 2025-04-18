@@ -86,7 +86,9 @@ If you want to run `twisterd` using a proxy or bind the connection to a specifie
 
 ## Web UI
 
-If you have installed `twister-core` using the instructions from this wiki, you already have [twister-html](https://github.com/twisterarmy/twister-html) included in your installation. Simply open [http://127.0.0.1:28332](http://127.0.0.1:28332) in your browser after [launching twisterd](#launch)
+Web user interface is the original way to interact with the twister P2P network.
+
+If you have installed `twister-core` using the instructions from this book, you already have [twister-html](https://github.com/twisterarmy/twister-html) client included in your installation. Simply open [http://127.0.0.1:28332](http://127.0.0.1:28332) in your browser after [launching twisterd](#launch)
 
 ## GUI
 
