@@ -101,7 +101,10 @@ After the first launch, take a look at following pages:
 > * the local cache is stored in the browser's local storage
 > * public data is distributed with other peers through the BitTorrent/DHT swarm, so new publications, profile changes, or direct messaging may take some time, and depend on the current [network status](https://twisterarmy.github.io/network)
 > * permanent data storage (such as user accounts) requires a new block to be mined by other peers or by you
-> * pay attention to what you are publishing; you cannot delete or change your published data later, as it is stored on different P2P nodes!
+> * if you have joined the twister network for the first time and encounter any [connection issues](https://github.com/twisterarmy/twister-html/issues/44) while publishing your initial message, please stay online and try to send your message again later!
+
+> [!IMPORTANT]
+> Pay attention to what you are publishing; you cannot delete or change your published data later, as it is stored on different P2P nodes!
 
 ## GUI
 
