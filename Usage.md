@@ -239,4 +239,4 @@ Use following list of the known JSON-RPC API libraries for twister P2P to create
 
 ## RSS API
 
-If you have `twister-core` configured with the `--enable-rss` option enabled (which is `yes` by default), you can connect an external RSS application to read the recent feed updates using [http://127.0.0.1:28332/rss](http://127.0.0.1:28332/rss) URL!
+If your `twister-core` is configured with the `--enable-rss` option enabled (which is `yes` by default), you can connect an external RSS application to read the recent feed updates using [http://127.0.0.1:28332/rss](http://127.0.0.1:28332/rss) URL!
