@@ -123,13 +123,11 @@ first, run the `twisterd` daemon:
 ./twisterd
 ```
 
-then, from another thread, request any command from the JSON-RPC API list to print the output, for example:
+then, from another thread, request any command from the [JSON-RPC API list](#json-rpc) to print the output, for example:
 
 ``` bash
 ./twisterd getbestblockhash
 ```
-
-See the [JSON-RPC](#json-rpc) section to get a list of all available CLI methods!
 
 ## API
 
