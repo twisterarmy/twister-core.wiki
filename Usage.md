@@ -117,6 +117,8 @@ At this moment, there is no known graphical interface available yet, but there i
 
 ### JSON-RPC
 
+#### CLI
+
 Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` tool, `twisterd` offers command line interaction through its built-in interface:
 
 first, run the `twisterd` daemon:
