@@ -113,11 +113,7 @@ At this moment, there is no known graphical interface available yet, but there i
 
 * [twister-control-center](https://github.com/twisterarmy/twister-control-center) - GTK4 client written in Rust to operate a local or remote `twisterd`
 
-## API
-
-### JSON-RPC
-
-#### CLI
+## CLI
 
 Unlike other Bitcoin-based wallets, which usually come with a separate `bitcoin-cli` tool, `twisterd` offers command line interaction through its built-in interface:
 
@@ -127,11 +123,17 @@ first, run the `twisterd` daemon:
 ./twisterd
 ```
 
-then, from another thread, request any command from the JSON-RPC API list to print the output:
+then, from another thread, request any command from the JSON-RPC API list to print the output, for example:
 
 ``` bash
 ./twisterd getbestblockhash
 ```
+
+See the [JSON-RPC](#json-rpc) section to get a list of all available CLI methods!
+
+## API
+
+### JSON-RPC
 
 #### Commands
 
