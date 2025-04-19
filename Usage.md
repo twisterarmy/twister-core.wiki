@@ -236,3 +236,7 @@ Use following list of the known JSON-RPC API libraries for twister P2P to create
 
 * [twister-php](https://github.com/twisterarmy/twister-php) (PHP 8) - [Composer](https://packagist.org/packages/twisterarmy/twister) library for `twister-core` RPC-JSON API to build interactive web-applications like [twister-rss-bot](https://github.com/twisterarmy/twister-rss-bot/)
 * [twistercore-rpc](https://github.com/twisterarmy/rust-twistercore-rpc) (Rust) - Client library / [crate](https://crates.io/crates/twistercore-rpc) with partially covered methods that used in the [twisterad](https://github.com/twisterarmy/twisterad) and [twister-control-center](https://github.com/twisterarmy/twister-control-center) applications, based on the original [Bitcoin Core JSON-RPC API](https://github.com/rust-bitcoin/rust-bitcoincore-rpc)
+
+## RSS API
+
+If you have `twister-core` configured with the `--enable-rss` option enabled (which is `yes` by default), you can connect an external RSS application to read the recent feed updates using [http://127.0.0.1:28332/rss](http://127.0.0.1:28332/rss) URL!
