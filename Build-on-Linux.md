@@ -48,7 +48,10 @@ sudo dnf install git autoconf automake libtool make\
         - enter `user` and `pwd` in the authorization dialog
     - create your account!
 
-    - Setup systemd service by pasting following text into the file `/etc/systemd/system/twister-core.service`
+### systemd
+
+Optionally, setup systemd service by pasting following text into the file `/etc/systemd/system/twister-core.service`
+
 ```
 [Unit]
 After=network.target
@@ -67,7 +70,10 @@ WantedBy=multi-user.target
 ```
 Inside that file, check/replace usernames, paths and `pwd`. Then enable and start the service:
 
-`systemctl daemon-reload; systemctl enable twister-core; systemctl start twister-core; systemctl status twister-core`
+* `systemctl daemon-reload`
+* `systemctl enable twister-core`
+* `systemctl start twister-core`
+* `systemctl status twister-core`
 
 ### Upgrade from repository
 
