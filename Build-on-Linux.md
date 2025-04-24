@@ -62,7 +62,7 @@ User=twister
 Group=twister
 ExecStart=/home/twister/twister-core/twisterd
 StandardOutput=null
-StandardError=file:/home/twister/twister-core/twister-core-errors.log
+StandardError=file:/home/twister/twister-core-errors.log
 Restart=on-failure
 
 [Install]
