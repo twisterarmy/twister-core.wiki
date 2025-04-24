@@ -52,7 +52,7 @@ sudo dnf install git autoconf automake libtool make\
 
 Optionally, setup systemd service by pasting following text into the file `/etc/systemd/system/twister-core.service`
 
-```
+``` /etc/systemd/system/twister-core.service
 [Unit]
 After=network.target
 
