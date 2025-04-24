@@ -48,7 +48,7 @@ sudo dnf install git autoconf automake libtool make\
         - enter `user` and `pwd` in the authorization dialog
     - create your account!
 
-### Setup systemd service
+### Systemd example
 
 Optionally, setup `systemd` service by pasting following text into the file `/etc/systemd/system/twister-core.service`
 
