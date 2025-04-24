@@ -48,6 +48,27 @@ sudo dnf install git autoconf automake libtool make\
         - enter `user` and `pwd` in the authorization dialog
     - create your account!
 
+    - Setup systemd service by pasting following text into the file `/etc/systemd/system/twister-seeder.service`
+```
+[Unit]
+After=network.target
+
+[Service]
+Type=simple
+User=twister
+Group=twister
+ExecStart=/home/twister/twister-core/twisterd -port=28333 -rpcuser=user -rpcpassword=password -rpcallowip=127.0.0.1
+StandardOutput=null
+StandardError=file:/home/twister/twister-core/twister-core-errors.log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+Inside that file, check/replace usernames, paths and `password`. Then enable and start the service:
+
+`systemctl daemon-reload; systemctl enable twister-seeder; systemctl start twister-seeder; systemctl status twister-seeder`
+
 ### Upgrade from repository
 
 Steps to upgrade your existing `twister-core` and `twister-html` from the repository sources:
