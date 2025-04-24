@@ -74,7 +74,7 @@ After=network.target
 Type=simple
 User=twister
 Group=twister
-ExecStart=/home/twister/twister-core/twisterd -port=28333 -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1
+ExecStart=/home/twister/twister-core/twisterd -rpcuser=user -rpcpassword=pwd -rpcallowip=127.0.0.1
 StandardOutput=null
 StandardError=file:/home/twister/twister-core/twister-core-errors.log
 Restart=on-failure
@@ -82,7 +82,10 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-Inside that file, check/replace usernames, paths and `pwd`. Then enable and start the service:
+* inside that file, check/replace usernames, paths and `pwd`
+* optionally, append `-port=28333` to `ExecStart` if you're running the node as a public peer
+
+Then enable and start the service:
 
 * `systemctl daemon-reload`
 * `systemctl enable twister-core`
