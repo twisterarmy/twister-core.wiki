@@ -48,7 +48,7 @@ sudo dnf install git autoconf automake libtool make\
         - enter `user` and `pwd` in the authorization dialog
     - create your account!
 
-### Systemd example
+### Setup systemd service
 
 Optionally, setup `systemd` service by pasting following text into the file `/etc/systemd/system/twister-core.service`
 
@@ -68,7 +68,7 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* optionally, append `-port=28333` to `ExecStart` if you're running the node as a public peer
+* append `-port=28333` to `ExecStart` if you're running the node as a public peer
 
 Then enable and start the service:
 
