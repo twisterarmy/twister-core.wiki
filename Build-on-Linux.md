@@ -68,7 +68,7 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* append `-port=28333` to `ExecStart` if you're running the node as a public peer
+* append `-port=28333` to `ExecStart` if you're running the node as a public peer and `-rpcallowip=yourip` if you need to access node WebUI (:28332) from a remote computer.
 
 Then enable and start the service:
 
