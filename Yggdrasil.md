@@ -91,6 +91,26 @@ Yggdrasil usually requires launching from the root user (to init the network int
 2. `cd yggdrasil-go`
 3. `./build`
 
+#### Setup connection
+
+First, generate the initial configuration file, which will include a randomly generated private key. This private key will be used as the Yggdrasil network identifier, and used to sign your permanent IPv6 address in the `0200::/7` range.
+
+``` bash
+./yggdrasil -genconf > /path/to/yggdrasil.conf
+```
+* the `/path/to` value is likely your `/root` directory
+
+To connect to the Yggdrasil network with the Internet, refer to the current [public peers list](https://publicpeers.neilalexander.dev/) and select the closest one(s), for example `tls://london.sabretruth.org:18472`
+
+Now open your `/path/to/yggdrasil.conf` and add this address into `Peers` section, for example:
+
+``` 
+Peers: [
+    tls://london.sabretruth.org:18472
+]
+```
+* you may add as many peers as you want
+
 #### Systemd example
 
 The following example assumes you are running Yggdrasil as the root user:
@@ -110,7 +130,7 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* replace `/path/to` with your value
+* replace `/path/to` with your value (e.g. `/root/yggdrasil-go`)
 
 To apply `systemd` configuration:
 
