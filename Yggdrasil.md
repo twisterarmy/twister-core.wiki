@@ -37,34 +37,34 @@ Check your current [golang](https://go.dev/) version:
 go version
 ```
 
-If it exists, make sure that no other apps are using it, and then remove it:
+if it exists, make sure that no other apps are using it, and then remove it:
 
 ``` bash
 apt remove golang
 ```
 * additionally, cleanup existing binaries with `rm -rf /usr/lib/go-VERSION`
 
-Navigate to the current user's home directory (usually it's the root user) with `cd ~`, and then download the latest version for your architecture:
+navigate to the current user's home directory (usually it's the root user) with `cd ~`, and then download the latest version for your architecture:
 
 ``` bash
 wget https://go.dev/dl/go1.24.2.linux-amd64.tar.gz
 ```
 * the latest version is available on the [official website](https://go.dev/dl/) - just replace the value
 
-Unarchive then remove `tar.gz` file:
+unarchive then remove `tar.gz` file:
 
 ``` bash
 tar -xzf go1.24.2.linux-amd64.tar.gz
 rm go1.24.2.linux-amd64.tar.gz
 ```
 
-Now, install it in the native system destination:
+now, install it in the native system destination:
 
 ``` bash
 sudo mv go /usr/local/
 ```
 
-Finally, setup the environment:
+finally, setup the environment:
 
 ``` bash
 export PATH=$PATH:/usr/local/go/bin
@@ -72,7 +72,7 @@ export GOPATH=~/go
 source .bashrc
 ```
 
-Check the installation with:
+check the installation with:
 
 ``` bash
 go version
