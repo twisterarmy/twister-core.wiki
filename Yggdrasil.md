@@ -133,15 +133,15 @@ After=network.target
 Type=simple
 User=yggstack
 Group=yggstack
-ExecStart=/path/to/yggstack -useconffile /home/yggstack/yggdrasil.conf -socks 127.0.0.1:1080
-StandardOutput=file:/home/yggstack/debug.log
-StandardError=file:/home/yggstack/error.log
+ExecStart=/path/to/yggstack -useconffile /path/to/yggdrasil.conf -socks 127.0.0.1:1080
+StandardOutput=file:/path/to/debug.log
+StandardError=file:/path/to/error.log
 Restart=on-failure
 
 [Install]
 WantedBy=multi-user.target
 ```
-* replace `/path/to/yggstack` with your value
+* replace `/path/to` with your value
 
 To apply `systemd` configuration:
 
