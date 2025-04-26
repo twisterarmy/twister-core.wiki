@@ -54,7 +54,7 @@ Run `twisterd` with `-connect=[HOST]:PORT` argument, where the `HOST:PORT` is th
 
 ### Connect some network only
 
-By default, `twisterd` accepts connections from all available network interfaces. This option can be helpful in situations where you are using some [proxy](#connect-with-proxy) that does not support certain address families, such as how [yggstack](#yggstack) does not support IPv4.
+By default, `twisterd` accepts connections from all available network interfaces. This option can be helpful in situations where you are using some [proxy](#connect-with-proxy) that does not support certain address families, such as how [Yggstack](#yggstack) does not support IPv4.
 
 To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` flag:
 
@@ -65,17 +65,17 @@ To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` 
 
 ### Connect with proxy
 
-#### yggstack
+#### Yggstack
 
 > [!NOTE]
 > Keep in mind that the current version of Yggstack has an unresolved connectivity [Issue #8](https://github.com/yggdrasil-network/yggstack/issues/8) that causes disconnections after some time of use. If possible, please prefer the full Yggdrasil node installation instead!
 
-[yggstack](https://github.com/yggdrasil-network/yggstack) is a proxy server for Yggdrasil that allows you to use this network without installing the full node. It is especially useful in cases where you don't want to grant root access to the Yggdrasil service, as such access is required to operate the network configuration during the startup of a new interface.
+[Yggstack](https://github.com/yggdrasil-network/yggstack) is a proxy server for Yggdrasil that allows you to use this network without installing the full node. It is especially useful in cases where you don't want to grant root access to the Yggdrasil service, as such access is required to operate the network configuration during the startup of a new interface.
 
 According to the [README](https://github.com/yggdrasil-network/yggstack#introduction):
 > Yggstack fills the gap by providing SOCKS5 proxy server and TCP port forwarder functionality similar to TOR router. It also can serve as a standalone network node to connect network segments.
 
-**How to use**
+##### How to use Yggstack
 
 First, run `yggstack` with the following arguments (replace the values with your own):
 
@@ -89,6 +89,36 @@ Now start `twisterd` with at least the following setup:
 ```
 * the `-socks=5` argument is not necessary, as version `5` should be the default (just make sure it is)
 * it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses, while `twisterd` expects all networks by default (see [#16](https://github.com/twisterarmy/twister-core/issues/16) and [onlynet](#connect-some-network-only) argument usage for details)
+
+##### Systemd example for Yggstack
+
+The following example assumes you are running Yggstack from a separate system user with a home directory (created with `useradd -m yggstack`)
+
+``` /etc/systemd/system/yggstack.service
+#/etc/systemd/system/yggstack.service
+[Unit]
+After=network.target
+
+[Service]
+Type=simple
+User=yggstack
+Group=yggstack
+ExecStart=/path/to/yggstack -useconffile /home/yggstack/yggdrasil.conf -socks 127.0.0.1:1080
+StandardOutput=file:/home/yggstack/debug.log
+StandardError=file:/home/yggstack/error.log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+* replace `/path/to/yggstack` with your value
+
+To apply `systemd` configuration:
+
+* `systemctl daemon-reload` - reload unit configuration
+* `systemctl enable yggstack` - start on system boot
+* `systemctl start yggstack` - launch `yggstack` service
+* `systemctl status yggstack` - check service status
 
 ### Bind on given address
 
