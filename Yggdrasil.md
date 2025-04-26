@@ -102,7 +102,7 @@ First, generate the initial configuration file, which will include a randomly ge
 
 To connect to the Yggdrasil network with the Internet (overlay mode), refer to the current [public peers](https://publicpeers.neilalexander.dev/) and select the closest one(s), for example `tls://london.sabretruth.org:18472`
 
-Now open your `/path/to/yggdrasil.conf` and add this address into `Peers` section, for example:
+Now open your `/path/to/yggdrasil.conf` and add this address into `Peers` array, for example:
 
 ``` 
 Peers: [
