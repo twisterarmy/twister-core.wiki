@@ -83,7 +83,15 @@ go version
 ```
 * it should be `1.24.2`
 
-### Systemd example
+#### Install Yggdrasil
+
+Yggdrasil usually requires launching from the root user (to init the network interface), so let's continue with the following steps from the root user in its home directory:
+
+1. `git clone https://github.com/yggdrasil-network/yggdrasil-go.git`
+2. `cd yggdrasil-go`
+3. `./build`
+
+#### Systemd example
 
 The following example assumes you are running Yggdrasil as the root user:
 
