@@ -27,7 +27,11 @@ However, if you are using the `twister-core` from the [miguelfreitas branch](htt
 
 ## Install
 
+A pre-compiled Yggdrasil bundle (including the `systemd` asset) should be available from the system repositories. Follow the [official guide](https://yggdrasil-network.github.io/installation.html) to install Yggdrasil on your system. If you want to build it from source, consider using the steps below.
+
 ### Build from source
+
+The following example explains the build process for Debian, but it should be compatible with any other Linux distribution.
 
 #### Install Go
 
