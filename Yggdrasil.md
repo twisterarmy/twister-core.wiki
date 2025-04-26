@@ -81,7 +81,7 @@ check the installation with:
 ``` bash
 go version
 ```
-* it should be `1.24.2`
+* as shown in the examples above, it should be `1.24.2`
 
 #### Install Yggdrasil
 
@@ -111,7 +111,7 @@ Peers: [
 ```
 * you may add as many peers as you want
 
-The basic configuration is now set up, and the Yggdrasil node is ready to launch!
+The basic configuration is now set up, and Yggdrasil node is ready to launch!
 
 #### Systemd example
 
