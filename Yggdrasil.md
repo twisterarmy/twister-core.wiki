@@ -90,7 +90,7 @@ Now start `twisterd` with at least the following setup:
 * the `-socks=5` argument is not necessary, as version `5` should be the default (just make sure it is)
 * it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses, while `twisterd` expects all networks by default (see [#16](https://github.com/twisterarmy/twister-core/issues/16) and [onlynet](#connect-some-network-only) argument usage for details)
 
-##### Systemd example for Yggstack
+##### Yggstack with systemd
 
 The following example assumes you are running Yggstack from a separate system user with a home directory (created with `useradd -m yggstack`)
 
