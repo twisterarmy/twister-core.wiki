@@ -25,6 +25,36 @@ If you are using `twister-core` from the [twisterarmy branch](https://github.com
 
 However, if you are using the `twister-core` from the [miguelfreitas branch](https://github.com/miguelfreitas/twister-core), you must configure it with the option `--enable-ipv6` (see `./configure --help` for details), then rebuild `twisterd`.
 
+## Install on Linux
+
+### Systemd example
+
+The following example assumes you are running Yggdrasil as the root user:
+
+``` /etc/systemd/system/yggdrasil.service
+#/etc/systemd/system/yggdrasil.service
+[Unit]
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/path/to/yggdrasil -useconffile /path/to/yggdrasil.conf
+StandardOutput=file:/path/to/yggdrasil-debug.log
+StandardError=file:/path/to/yggdrasil-error.log
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+```
+* replace `/path/to` with your value
+
+To apply `systemd` configuration:
+
+* `systemctl daemon-reload` - reload unit configuration
+* `systemctl enable yggdrasil` - start on system boot
+* `systemctl start yggdrasil` - launch `yggstack` service
+* `systemctl status yggdrasil` - check service status
+
 ## Usage examples
 
 ### Connect all peers
