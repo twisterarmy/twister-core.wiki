@@ -100,7 +100,7 @@ First, generate the initial configuration file, which will include a randomly ge
 ```
 * the `/path/to` value is likely your `/root` directory
 
-To connect to the Yggdrasil network with the Internet, refer to the current [public peers list](https://publicpeers.neilalexander.dev/) and select the closest one(s), for example `tls://london.sabretruth.org:18472`
+To connect to the Yggdrasil network with the Internet (overlay mode), refer to the current [public peers](https://publicpeers.neilalexander.dev/) and select the closest one(s), for example `tls://london.sabretruth.org:18472`
 
 Now open your `/path/to/yggdrasil.conf` and add this address into `Peers` section, for example:
 
@@ -110,6 +110,8 @@ Peers: [
 ]
 ```
 * you may add as many peers as you want
+
+The basic configuration is now set up, and the Yggdrasil node is ready to launch!
 
 #### Systemd example
 
