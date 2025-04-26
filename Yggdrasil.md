@@ -75,7 +75,7 @@ To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` 
 According to the [README](https://github.com/yggdrasil-network/yggstack#introduction):
 > Yggstack fills the gap by providing SOCKS5 proxy server and TCP port forwarder functionality similar to TOR router. It also can serve as a standalone network node to connect network segments.
 
-##### How to use Yggstack
+**How to use**
 
 First, run `yggstack` with the following arguments (replace the values with your own):
 
@@ -90,7 +90,7 @@ Now start `twisterd` with at least the following setup:
 * the `-socks=5` argument is not necessary, as version `5` should be the default (just make sure it is)
 * it is important to run connection with `-onlynet=IPv6` because `yggstack` operates with Yggdrasil's IPv6 addresses, while `twisterd` expects all networks by default (see [#16](https://github.com/twisterarmy/twister-core/issues/16) and [onlynet](#connect-some-network-only) argument usage for details)
 
-##### Systemd example for Yggstack
+**Systemd example**
 
 The following example assumes you are running Yggstack from a separate system user with a home directory (created with `useradd -m yggstack`)
 
