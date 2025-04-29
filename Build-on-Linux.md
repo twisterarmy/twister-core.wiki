@@ -61,7 +61,7 @@ After=network.target
 Type=simple
 User=twister
 Group=twister
-ExecStart=/home/twister/twister-core/twisterd
+ExecStart=/home/twister/twister-core/twisterd -printtoconsole
 StandardOutput=null
 StandardError=file:/home/twister/twister-core-errors.log
 Restart=on-failure
@@ -69,8 +69,9 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* append `-port=28333` to `ExecStart` if you're running the node as a public peer
+* `ExecStart` contains the `-printtoconsole` option, which directs the debug output to `StandardOutput` instead of the `debug.log` file, then disables it by setting to the `null` value
 * note that the previously created `twister.conf` file contains RPC credentials; alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments
+* append `-port=28333` to `ExecStart` if you're running the node as a public peer
 
 then enable and start the service:
 
