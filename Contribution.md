@@ -9,4 +9,4 @@ Feel free to participate in the development by following these steps:
     * replace `message` with your value
 5. `git push --set-upstream origin my-patch`
     * replace `my-patch` with your patch name
-6. create new [Pull request](https://github.com/twisterarmy/twister-core/pulls)
+6. create new [Pull request](https://github.com/twisterarmy/twister-core/pulls)!
