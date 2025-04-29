@@ -69,16 +69,17 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* `ExecStart` contains the `-printtoconsole` option, which directs the debug output to `StandardOutput` instead of the `debug.log` file, then disables it by setting to the `null` value
-* note that the previously created `twister.conf` file contains RPC credentials; alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments
-* append `-port=28333` to `ExecStart` if you're running the node as a public peer
+> [!NOTE]
+> * The `ExecStart` command contains the `-printtoconsole` option, which routes the debug output to `StandardOutput` instead of the `debug.log` file, then disables it by setting to the `null` value
+> * The example above requires a previously created `twister.conf` file that contains defined RPC credentials. Alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments (see `./twisterd --help` for more details)
+> * Support the network by open port `28333` and append `-port=28333` to `ExecStart` if you're running the node as a public peer
 
-then enable and start the service:
+Then enable and start the service:
 
-* `systemctl daemon-reload`
-* `systemctl enable twister-core`
-* `systemctl start twister-core`
-* `systemctl status twister-core`
+1. `systemctl daemon-reload`
+2. `systemctl enable twister-core`
+3. `systemctl start twister-core`
+4. `systemctl status twister-core`
 
 ### Upgrade from repository
 
