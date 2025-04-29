@@ -40,6 +40,7 @@ sudo dnf install git autoconf automake libtool make\
 2. Setup [twister-html](https://github.com/twisterarmy/twister-html) (web UI)
     - `mkdir ~/.twister`
     - `echo -e "rpcuser=user\nrpcpassword=pwd\nrpcallowip=127.0.0.1" > ~/.twister/twister.conf`
+        - use `-rpcallowip=*` mask if you want to connect remotely with a dynamic IP address, but make sure you have provided strong credentials along with an SSL certificate (see the **Remote Node** page for more details)
     - `chmod 600 ~/.twister/twister.conf`
     - `git clone https://github.com/twisterarmy/twister-html.git ~/.twister/html`
 3. Launch twister
@@ -68,9 +69,10 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
-* append `-port=28333` to `ExecStart` if you're running the node as a public peer and `-rpcallowip=*` if you need to access node WebUI (:28332) from a remote computer. Note that the previously created `/home/twister/.twister/twister.conf` file should contain unique and safe password.
+* append `-port=28333` to `ExecStart` if you're running the node as a public peer
+* note that the previously created `twister.conf` file contains RPC credentials; alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments
 
-Then enable and start the service:
+then enable and start the service:
 
 * `systemctl daemon-reload`
 * `systemctl enable twister-core`
