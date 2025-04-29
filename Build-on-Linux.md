@@ -71,7 +71,7 @@ WantedBy=multi-user.target
 ```
 > [!NOTE]
 > * The `ExecStart` command contains the `-printtoconsole` option, which routes the debug output to `StandardOutput` instead of the `debug.log` file, then disables it by setting to the `null` value
-> * The example above requires a previously created `twister.conf` file that contains defined RPC credentials. Alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments (see `./twisterd --help` for more details)
+> * The example above requires a previously created `twister.conf` file that contains RPC credentials defined in the previous steps. Alternatively, you may forcefully overwrite them by using the custom `-rpcuser`, `-rpcpassword`, and `-rpcallowip` arguments (see `./twisterd --help` for more details)
 > * Support the network by open port `28333` and append `-port=28333` to `ExecStart` if you're running the node as a public peer
 
 Then enable and start the service:
