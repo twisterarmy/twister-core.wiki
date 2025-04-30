@@ -1,11 +1,12 @@
 ## Become a public peer
 
-Assist newcomers in discovering other peers by open following ports:
+Assist newcomers in discovering other peers by open following ports (by [#22](https://github.com/miguelfreitas/twister-core/issues/22#issuecomment-32464556)):
 
-* `28333` - TCP
-* `29333` - TCP + UDP
-* `4433` - SSL (optional)
+* `28333` - TCP, must be open for blockchain sync operations, sSupports UPnP
+* `29333` - TCP + UDP, must be open for DHT operations, supports UPnP
+* `4433` - DHT-over-SSL, likely unused at this point
 * `4434` - SSL (optional)
+* `20000+` outbound - `twisterd` will open outgoing connections on a number of ephemeral ports to manage both blockchain sync and DHT operations, supports UPnP
 
 ``` bash
 sudo ufw allow PORT_NUMBER
