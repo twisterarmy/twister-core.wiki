@@ -12,7 +12,7 @@ To launch, run following command:
 
 ### Startup options
 
-If you want to run `twisterd` using a proxy or bind the connection to a specified network interface, consider using the following options:
+If you want to run `twisterd` using a proxy, bind the connection to a specified network interface, or configure other settings, consider using the following options:
 
 ``` bash
 -?                                     This help message
