@@ -2,7 +2,7 @@
 
 Assist newcomers in discovering other peers by open following ports (by [#22](https://github.com/miguelfreitas/twister-core/issues/22#issuecomment-32464556)):
 
-* `28333` - TCP, must be open for blockchain sync operations, sSupports UPnP
+* `28333` - TCP, must be open for blockchain sync operations, supports UPnP
 * `29333` - TCP + UDP, must be open for DHT operations, supports UPnP
 * `4433` - DHT-over-SSL, likely unused at this point
 * `4434` - SSL (optional)
