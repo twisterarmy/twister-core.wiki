@@ -29,7 +29,7 @@ sudo dnf install git autoconf automake libtool make\
 **Build steps**
 
 > [!IMPORTANT]
-> Make sure you have at least 1 GB of memory to compile twister or connect a temporary swap file before continue!
+> Make sure you have at least 1 GB of memory to compile twister or connect a temporary swap file (see the **Administration** page) before continue!
 
 1. Build [twister-core](https://github.com/twisterarmy/twister-core)
     - `sudo useradd -m twister` - create new user with home directory (set password with `sudo passwd twister`)
