@@ -5,7 +5,7 @@ Assist newcomers in discovering other peers by open following ports ([source](ht
 * `28333` - TCP, must be open for blockchain sync operations, supports UPnP
 * `29333` - TCP + UDP, must be open for DHT operations, supports UPnP
 * `4433` - DHT-over-SSL, likely unused at this point
-* `4434` - SSL (optional)
+* `4434` - _wants specification_
 * `20000+` outbound - `twisterd` will open outgoing connections on a number of ephemeral ports to manage both blockchain sync and DHT operations, supports UPnP
 
 ``` bash
