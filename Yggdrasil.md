@@ -170,14 +170,17 @@ Run `twisterd` with `-connect=[HOST]:PORT` argument, where the `HOST:PORT` is th
 
 ### Connect some network only
 
-By default, `twisterd` accepts connections from all available network interfaces. This option can be helpful in situations where you are using some [proxy](#connect-with-proxy) that does not support certain address families, such as how [Yggstack](#yggstack) does not support IPv4.
+By default, `twisterd` accepts connections from all available networks. This option can be helpful in situations where you are using some [proxy](#connect-with-proxy) that does not support certain address families, such as how [Yggstack](#yggstack) does not support IPv4, or if you want to limit connections to a specific (e.g. local) network only.
 
-To use only the IPv6 network family, launch `twisterd` with the `-onlynet=IPv6` flag:
+For example, to use only the Yggdrasil network family, launch `twisterd` with the `-onlynet=yggdrasil` (or `-onlynet=ygg`) flag:
 
 ``` bash
-./twisterd -onlynet=IPv6
+./twisterd -onlynet=ygg
 ```
-* `IPv4`|`IPv6`|`Tor` - see also `./twisterd --help`
+* `ipv4`|`ipv6`|`tor`|`ygg` or `yggdrasil` - see also `./twisterd --help`
+
+> [!IMPORTANT]
+> Pay attention, that `onlynet` option only affects **outgoing** connections!
 
 ### Connect with proxy
 
