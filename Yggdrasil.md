@@ -17,7 +17,7 @@ Yggdrasil can be useful in situations when you want to:
 > [!IMPORTANT] 
 > * Unlike Tor, Yggdrasil is not designed for anonymization; however, it can enhance your routing capabilities when combined with those technologies, but only when configured outside of the twister context!
 > * The `twister-core` software does not provide any Yggdrasil features by itself, only IPv6 support. This means that using the Yggdrasil network with twister does not ensure that you are connectable only from this network; the application's behavior in this case requires additional audit.
-> * When installing Yggdrasil, make sure your firewall is configured properly, as any service launched on `0.0.0.0` will be visible over NAT, similar to how it would be on the local network. To check which services are listening for external connections, run the command `netstat -tulpn | grep LISTEN`
+> * When installing Yggdrasil, make sure your firewall is configured properly, as any service launched on `0.0.0.0` will be visible over NAT, similar to how it would be on the local network. To check which services are listening for external connections, run the command `netstat -tulpn | grep twisterd`
 
 ## IPv6 support
 
