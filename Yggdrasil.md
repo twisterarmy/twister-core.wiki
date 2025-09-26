@@ -273,9 +273,7 @@ The following list includes all known peers from that source. Since the Yggdrasi
 
 | Host                      | Port, TCP | Port, UDP+TCP | Online |
 |:--------------------------|:---------:|:-------------:|:------:|
-| [300:17a8:aabf:108f::33]  | 28333     | 29333         | 2025   |
-| [301:23b4:991a:634d::33]  | 28333     | 29333         | 2023   |
-| [301:5eb5:f061:678e::33]  | 28333     | 29333         | 2023   |
+| [204:78f3:7c56:a432:f66c:fa1d:8d9b:b332]  | 28333     | 29333         | 2025/09   |
 
 ## Related software
 
