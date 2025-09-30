@@ -3,7 +3,7 @@
 > [!NOTE]
 > Tested on a pristine `amd64`, `armhf`:
 > * Debian 12
-> * Fedora 41
+> * Fedora 41, 42
 > * Ubuntu
 >   * `20.04`
 >   * `22.04`
