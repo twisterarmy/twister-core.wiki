@@ -40,6 +40,7 @@ sudo dnf install git autoconf automake libtool make\
     - `./configure`
         - ARM only: `--with-boost-libdir=/usr/lib/arm-linux-gnueabihf --disable-sse2`
         - Debug libtorrent/DHT connections: `--enable-logging=verbose --enable-dht=logging`, see also [#82](https://github.com/miguelfreitas/twister-core/issues/82#issuecomment-32647212)
+            - see `dht_routing_table_state.txt` and `dht.log` on `--enable-dht=logging`
     - `make`
 2. Setup [twister-html](https://github.com/twisterarmy/twister-html) (web UI)
     - `mkdir ~/.twister`
